@@ -1,53 +1,58 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { X } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { Menu, X } from "lucide-react";
+import { CONTACT_HREF, NAV_ITEMS, isNavItemActive } from "@/data/navigation";
 
-const NAV_ITEMS = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/skills", label: "Skills" },
-  { href: "/experience", label: "Experience" },
-  { href: "/projects", label: "Projects" },
-  { href: "/services", label: "Services" },
-] as const;
+export default function MobileDrawer() {
+  const pathname = usePathname();
+  const [isOpen, setIsOpen] = useState(false);
 
-const CONTACT_HREF = "/contact";
-
-interface MobileDrawerProps {
-  isOpen: boolean;
-  onClose: () => void;
-  pathname: string;
-}
-
-export default function MobileDrawer({
-  isOpen,
-  onClose,
-  pathname,
-}: MobileDrawerProps) {
-  const drawerRef = useRef<HTMLDivElement>(null);
+  const triggerBtnRef = useRef<HTMLButtonElement>(null);
   const closeBtnRef = useRef<HTMLButtonElement>(null);
-  const firstFocusableRef = useRef<HTMLAnchorElement | null>(null);
   const lastFocusableRef = useRef<HTMLAnchorElement | null>(null);
+  const restoreFocusRef = useRef(true);
 
-  // Lock body scroll while the drawer is open.
+  const closeDrawer = useCallback((restoreFocus = true) => {
+    restoreFocusRef.current = restoreFocus;
+    setIsOpen(false);
+  }, []);
+
+  // Track previous open state so focus returns only when closing from open.
+  const wasOpenRef = useRef(false);
   useEffect(() => {
     if (isOpen) {
       document.body.style.overflow = "hidden";
       closeBtnRef.current?.focus();
+    } else if (wasOpenRef.current && restoreFocusRef.current) {
+      triggerBtnRef.current?.focus();
     }
+    wasOpenRef.current = isOpen;
     return () => {
       document.body.style.overflow = "";
     };
   }, [isOpen]);
+
+  // Auto-close drawer when viewport widens past desktop breakpoint (1024px).
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(min-width: 1024px)");
+    const handleChange = (event: MediaQueryListEvent) => {
+      if (event.matches) {
+        closeDrawer(false);
+      }
+    };
+    mediaQuery.addEventListener("change", handleChange);
+    return () => mediaQuery.removeEventListener("change", handleChange);
+  }, [closeDrawer]);
 
   // Keyboard handling: Escape closes, Tab cycles focus inside the drawer.
   useEffect(() => {
     if (!isOpen) return;
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
-        onClose();
+        closeDrawer(true);
         return;
       }
       if (e.key !== "Tab") return;
@@ -64,59 +69,114 @@ export default function MobileDrawer({
     };
     document.addEventListener("keydown", handleKeyDown);
     return () => document.removeEventListener("keydown", handleKeyDown);
-  }, [isOpen, onClose]);
+  }, [isOpen, closeDrawer]);
 
   const handleBackdropClick = (e: React.MouseEvent) => {
-    if (e.target === e.currentTarget) onClose();
+    if (e.target === e.currentTarget) closeDrawer(true);
   };
+
+  const isContactActive = isNavItemActive(pathname, CONTACT_HREF);
 
   return (
     <>
+      {/* Desktop navigation */}
+      <nav
+        className="hidden items-center gap-gutter-lg lg:flex"
+        aria-label="Primary navigation"
+      >
+        {NAV_ITEMS.map((item) => {
+          const active = isNavItemActive(pathname, item.href);
+          return (
+            <Link
+              key={item.href}
+              href={item.href}
+              className={`rounded-sm border-b-2 pb-1 font-body text-label-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface ${
+                active
+                  ? "border-primary text-primary"
+                  : "border-transparent text-on-surface-variant hover:text-primary"
+              }`}
+              aria-current={active ? "page" : undefined}
+            >
+              {item.label}
+            </Link>
+          );
+        })}
+        <Link
+          href={CONTACT_HREF}
+          aria-current={isContactActive ? "page" : undefined}
+          className={`rounded border px-gutter-md py-gutter-xs font-body text-label-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface ${
+            isContactActive
+              ? "border-primary bg-primary text-on-primary"
+              : "border-outline text-on-surface hover:bg-surface-container-high hover:text-primary"
+          }`}
+        >
+          Contact Me
+        </Link>
+      </nav>
+
+      {/* Mobile menu toggle */}
+      <button
+        ref={triggerBtnRef}
+        type="button"
+        className="flex min-h-[40px] items-center gap-gutter-xs rounded-sm px-2 text-on-surface transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface lg:hidden"
+        aria-label="Open navigation menu"
+        aria-expanded={isOpen}
+        aria-controls="mobile-drawer"
+        onClick={() => setIsOpen((prev) => !prev)}
+      >
+        <Menu className="h-5 w-5 stroke-[1.75]" aria-hidden="true" />
+        <span className="font-body text-label-sm">Menu</span>
+      </button>
+
+      {/* Backdrop */}
       {isOpen && (
         <div
-          className="fixed inset-0 z-50 bg-black/60"
+          className="fixed inset-0 z-50 bg-surface/80"
           onClick={handleBackdropClick}
           aria-hidden="true"
         />
       )}
+
+      {/* Drawer dialog */}
       <div
         id="mobile-drawer"
-        ref={drawerRef}
         role="dialog"
         aria-modal="true"
         aria-label="Navigation menu"
         aria-hidden={!isOpen}
-        className={`fixed top-0 left-0 z-50 h-full w-full max-w-xs bg-surface-container border-r border-outline transform transition-all ${
+        inert={!isOpen}
+        className={`fixed top-0 left-0 z-50 h-full w-full max-w-xs border-r border-outline bg-surface-container transform transition-all ${
           isOpen
             ? "visible translate-x-0 duration-[220ms] ease-[cubic-bezier(0.2,0,0,1)]"
             : "invisible pointer-events-none -translate-x-full duration-[150ms] ease-[cubic-bezier(0.3,0,1,1)]"
         }`}
       >
-        <div className="flex h-16 items-center justify-between px-gutter-md border-b border-outline">
-          <span className="font-body text-label-lg font-bold">Navigation</span>
+        <div className="flex h-16 items-center justify-between border-b border-outline px-gutter-md">
+          <span className="font-title text-title-md text-on-surface">
+            Navigation
+          </span>
           <button
             ref={closeBtnRef}
-            className="flex w-8 h-8 items-center justify-center rounded text-on-surface hover:text-primary transition-colors"
+            type="button"
+            className="flex h-10 w-10 items-center justify-center rounded text-on-surface transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-container"
             aria-label="Close navigation menu"
-            onClick={onClose}
+            onClick={() => closeDrawer(true)}
           >
-            <X className="w-5 h-5 stroke-[1.75]" aria-hidden="true" />
+            <X className="h-5 w-5 stroke-[1.75]" aria-hidden="true" />
           </button>
         </div>
         <nav className="px-gutter-md py-gutter-md" aria-label="Mobile navigation">
-          {NAV_ITEMS.map((item, index) => {
-            const active = pathname === item.href;
-            const isFirst = index === 0;
+          {NAV_ITEMS.map((item) => {
+            const active = isNavItemActive(pathname, item.href);
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                ref={isFirst ? firstFocusableRef : undefined}
-                onClick={onClose}
-                className={`flex w-full items-center gap-gutter-sm px-gutter-sm py-gutter-md rounded-lg text-sm font-medium transition-colors ${
+                onClick={() => closeDrawer(false)}
+                className={`flex min-h-[44px] w-full items-center gap-gutter-sm rounded-lg px-gutter-sm py-gutter-sm text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-container ${
                   active
-                    ? "bg-surface-container-high text-primary border-l-2 border-l-primary"
-                    : "text-on-surface-variant hover:text-primary hover:bg-surface-container-high/50"
+                    ? "border-l-2 border-l-primary bg-surface-container-high text-primary"
+                    : "text-on-surface-variant hover:bg-surface-container-high/50 hover:text-primary"
                 }`}
                 aria-current={active ? "page" : undefined}
               >
@@ -127,8 +187,13 @@ export default function MobileDrawer({
           <Link
             href={CONTACT_HREF}
             ref={lastFocusableRef}
-            onClick={onClose}
-            className="mt-gutter-md flex w-full items-center justify-center gap-gutter-sm px-gutter-md py-gutter-md rounded-lg border border-primary text-primary text-sm font-medium transition-colors hover:bg-primary hover:text-on-primary"
+            onClick={() => closeDrawer(false)}
+            aria-current={isContactActive ? "page" : undefined}
+            className={`mt-gutter-md flex min-h-[44px] w-full items-center justify-center gap-gutter-sm rounded-lg border px-gutter-md py-gutter-sm text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-container ${
+              isContactActive
+                ? "border-primary bg-primary text-on-primary"
+                : "border-primary text-primary hover:bg-primary hover:text-on-primary"
+            }`}
           >
             Contact Me
           </Link>

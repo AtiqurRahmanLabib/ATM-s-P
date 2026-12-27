@@ -1,15 +1,8 @@
 import Link from "next/link";
 import { Briefcase, Code2, Mail } from "lucide-react";
-
-const FOOTER_LINKS = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/skills", label: "Skills" },
-  { href: "/experience", label: "Experience" },
-  { href: "/projects", label: "Projects" },
-  { href: "/services", label: "Services" },
-  { href: "/contact", label: "Contact" },
-] as const;
+import { CONTACT_INFO } from "@/data/contact";
+import { CONTACT_HREF, FOOTER_LINKS } from "@/data/navigation";
+import { isSafeHttpUrl } from "@/lib/url";
 
 const TECHNICAL_FOCUS = [
   "Linux Administration",
@@ -26,27 +19,6 @@ interface SocialItem {
   external?: boolean;
 }
 
-const SOCIAL_ITEMS: readonly SocialItem[] = [
-  {
-    id: "github",
-    label: "GitHub",
-    href: null,
-    external: true,
-  },
-  {
-    id: "linkedin",
-    label: "LinkedIn",
-    href: null,
-    external: true,
-  },
-  {
-    id: "contact",
-    label: "Contact page",
-    href: "/contact",
-    external: false,
-  },
-] as const;
-
 function SocialIcon({ id }: { id: SocialItem["id"] }) {
   const iconClass = "h-[18px] w-[18px] stroke-[1.75]";
   switch (id) {
@@ -60,6 +32,31 @@ function SocialIcon({ id }: { id: SocialItem["id"] }) {
 }
 
 export default function Footer() {
+  const socialItems: readonly SocialItem[] = [
+    {
+      id: "github",
+      label: "GitHub",
+      href: isSafeHttpUrl(CONTACT_INFO.githubUrl)
+        ? CONTACT_INFO.githubUrl
+        : null,
+      external: true,
+    },
+    {
+      id: "linkedin",
+      label: "LinkedIn",
+      href: isSafeHttpUrl(CONTACT_INFO.linkedinUrl)
+        ? CONTACT_INFO.linkedinUrl
+        : null,
+      external: true,
+    },
+    {
+      id: "contact",
+      label: "Contact page",
+      href: CONTACT_HREF,
+      external: false,
+    },
+  ];
+
   return (
     <footer className="border-t border-outline bg-surface">
       <div className="mx-auto max-w-7xl px-gutter-md py-section-sm sm:px-gutter-lg lg:px-gutter-xl">
@@ -131,14 +128,25 @@ export default function Footer() {
             <h2 className="font-label text-label-sm uppercase text-primary">
               Connect
             </h2>
-            <p className="text-body-md text-on-surface">
-              Email: [email placeholder]
-            </p>
+            {CONTACT_INFO.email ? (
+              <p className="text-body-md text-on-surface">
+                <a
+                  href={`mailto:${CONTACT_INFO.email}`}
+                  className="rounded-sm transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+                >
+                  {CONTACT_INFO.email}
+                </a>
+              </p>
+            ) : (
+              <p className="text-body-md text-on-surface-variant">
+                Direct email pending
+              </p>
+            )}
             <p className="text-body-md text-on-surface-variant">
-              Location: Dhaka, Bangladesh
+              Location: {CONTACT_INFO.location}
             </p>
             <div className="flex items-center gap-gutter-sm pt-gutter-xs">
-              {SOCIAL_ITEMS.map((item) => {
+              {socialItems.map((item) => {
                 if (!item.href) {
                   return (
                     <span
@@ -192,7 +200,7 @@ export default function Footer() {
             © 2026 Atikur Rahman. All rights reserved.
           </p>
           <p className="font-label text-label-sm text-on-surface-variant">
-            Portfolio · Dhaka, Bangladesh
+            Portfolio · {CONTACT_INFO.location}
           </p>
         </div>
       </div>

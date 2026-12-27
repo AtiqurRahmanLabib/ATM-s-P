@@ -141,6 +141,7 @@
 html {
   background-color: #090e17;
   color: #f8fafc;
+  scroll-padding-top: 4rem;
 }
 
 body {

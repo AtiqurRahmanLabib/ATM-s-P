@@ -53,6 +53,7 @@ function NodeIcon({ id }: { id: TopologyNode["id"] }) {
 export default function TopologyMonitor() {
   return (
     <div
+      role="region"
       className="overflow-hidden rounded-lg border border-outline bg-surface-container shadow-[0_0_0_1px_rgba(29,41,59,0.2)]"
       aria-label="Infrastructure lab topology overview"
     >

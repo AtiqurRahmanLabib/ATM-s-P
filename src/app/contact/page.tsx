@@ -13,6 +13,7 @@ import Badge from "@/components/ui/Badge";
 import Card from "@/components/ui/Card";
 import SectionHeader from "@/components/ui/SectionHeader";
 import { CONTACT_INFO, OPPORTUNITY_INTERESTS } from "@/data/contact";
+import { isSafeHttpUrl } from "@/lib/url";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -116,7 +117,7 @@ export default function ContactPage() {
                 )}
 
                 {/* LinkedIn */}
-                {CONTACT_INFO.linkedinUrl ? (
+                {isSafeHttpUrl(CONTACT_INFO.linkedinUrl) ? (
                   <a
                     href={CONTACT_INFO.linkedinUrl}
                     target="_blank"
@@ -158,7 +159,7 @@ export default function ContactPage() {
                 )}
 
                 {/* GitHub */}
-                {CONTACT_INFO.githubUrl ? (
+                {isSafeHttpUrl(CONTACT_INFO.githubUrl) ? (
                   <a
                     href={CONTACT_INFO.githubUrl}
                     target="_blank"
@@ -260,16 +261,7 @@ export default function ContactPage() {
                       [Email address pending]
                     </h2>
                     <p className="max-w-prose text-body-lg text-on-surface-variant">
-                      Atikur Rahman&apos;s verified email address has not been
-                      supplied yet. Once added to{" "}
-                      <code className="font-label text-label-md text-on-surface">
-                        src/data/contact.ts
-                      </code>
-                      , this entire box becomes a clickable{" "}
-                      <code className="font-label text-label-md text-on-surface">
-                        mailto:
-                      </code>{" "}
-                      link.
+                      Direct email contact will appear here once published.
                     </p>
                   </div>
 

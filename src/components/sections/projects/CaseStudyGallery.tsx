@@ -19,8 +19,21 @@ export default function CaseStudyGallery({
 
   if (!activeSlide) return null;
 
+  const handleThumbKeyDown = (e: React.KeyboardEvent, index: number) => {
+    if (e.key === "ArrowRight") {
+      e.preventDefault();
+      setActiveIndex((index + 1) % slides.length);
+    } else if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      setActiveIndex((index - 1 + slides.length) % slides.length);
+    }
+  };
+
   return (
     <div className="space-y-gutter-md">
+      <p className="sr-only" aria-live="polite">
+        Showing slide {activeIndex + 1} of {slides.length}: {activeSlide.title}
+      </p>
       {/* Main Viewer */}
       <div className="relative aspect-video overflow-hidden rounded-lg border border-outline bg-surface-container">
         {activeSlide.imageSrc ? (
@@ -64,11 +77,12 @@ export default function CaseStudyGallery({
           const isActive = index === activeIndex;
           return (
             <button
-              key={slide.thumb}
+              key={`${slide.thumb}-${index}`}
               type="button"
               aria-pressed={isActive}
               onClick={() => setActiveIndex(index)}
-              className={`min-h-[64px] rounded border bg-surface p-gutter-md text-left transition-colors duration-[var(--duration-state-change)] ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+              onKeyDown={(e) => handleThumbKeyDown(e, index)}
+              className={`min-h-[64px] rounded border bg-surface p-gutter-md text-left transition-colors duration-[var(--duration-state-change)] ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface ${
                 isActive
                   ? "border-primary"
                   : "border-outline hover:border-primary"

@@ -1,6 +1,6 @@
 import type { CaseStudyDetail } from "@/types/projects";
 
-export const CASE_STUDIES: Record<string, CaseStudyDetail> = {
+export const CASE_STUDIES: Readonly<Record<string, CaseStudyDetail>> = {
   "linux-web-server-wordpress-hosting": {
     slug: "linux-web-server-wordpress-hosting",
     categoryEyebrow: "LINUX & SERVERS",

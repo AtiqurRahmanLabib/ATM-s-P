@@ -1,12 +1,4 @@
-export interface ContactInfo {
-  email: string | null;
-  phone: string | null;
-  location: string;
-  timezoneLabel: string;
-  countryCode: string;
-  linkedinUrl: string | null;
-  githubUrl: string | null;
-}
+import type { ContactInfo } from "@/types/contact";
 
 /**
  * Single source of truth for direct contact details.

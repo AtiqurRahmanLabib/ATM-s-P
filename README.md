@@ -34,14 +34,14 @@ npm run start      # Serve production build locally
 │       ├── profile/       # Future portrait photo
 │       └── projects/      # Future project screenshots
 ├── src/
-│   ├── app/               # App Router layout, global styles, metadata & pages
+│   ├── app/               # App Router layout, global styles, metadata, 404 & pages
 │   ├── components/
-│   │   ├── layout/        # Future Header, MobileDrawer, Footer, Breadcrumb, etc.
-│   │   ├── ui/            # Future reusable design-system primitives
-│   │   └── sections/      # Future page-specific section components
-│   ├── data/              # Future typed static portfolio content modules
-│   ├── lib/               # Shared helpers (cn.ts, future validation.ts)
-│   └── types/             # Future shared TypeScript interfaces
+│   │   ├── layout/        # Header, MobileDrawer, Footer, Breadcrumb
+│   │   ├── ui/            # Reusable design-system primitives (Badge, Card, MediaFrame, SectionHeader)
+│   │   └── sections/      # Home & projects section components (including ProjectDiagram & CaseStudyGallery)
+│   ├── data/              # Typed static portfolio content modules & navigation
+│   ├── lib/               # Shared helpers (cn.ts, url.ts)
+│   └── types/             # Shared TypeScript interfaces
 ```
 
 ## Key Documentation

@@ -1,12 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, FolderSync, Globe, Network, Video } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Badge from "@/components/ui/Badge";
-import type {
-  Project,
-  ProjectAccentTone,
-  ProjectIconName,
-} from "@/types/projects";
+import type { Project, ProjectAccentTone } from "@/types/projects";
+import { ProjectIcon } from "./ProjectDiagram";
 
 interface ProjectCardProps {
   project: Project;
@@ -16,26 +13,6 @@ const ACCENT_ICON_CLASSES: Record<ProjectAccentTone, string> = {
   primary: "text-primary",
   secondary: "text-secondary",
 };
-
-function ProjectPreviewIcon({
-  name,
-  accent,
-}: {
-  name: ProjectIconName;
-  accent: ProjectAccentTone;
-}) {
-  const iconClass = `mb-gutter-sm h-9 w-9 stroke-[1.75] ${ACCENT_ICON_CLASSES[accent]}`;
-  switch (name) {
-    case "globe":
-      return <Globe className={iconClass} aria-hidden="true" />;
-    case "folder-sync":
-      return <FolderSync className={iconClass} aria-hidden="true" />;
-    case "network":
-      return <Network className={iconClass} aria-hidden="true" />;
-    case "video":
-      return <Video className={iconClass} aria-hidden="true" />;
-  }
-}
 
 export default function ProjectCard({ project }: ProjectCardProps) {
   return (
@@ -56,7 +33,10 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             role="img"
             aria-label={`${project.title} screenshot placeholder`}
           >
-            <ProjectPreviewIcon name={project.icon} accent={project.accent} />
+            <ProjectIcon
+              name={project.icon}
+              className={`mb-gutter-sm h-9 w-9 stroke-[1.75] ${ACCENT_ICON_CLASSES[project.accent]}`}
+            />
             <span className="font-label text-label-sm text-on-surface-variant">
               {project.placeholderLabel}
             </span>

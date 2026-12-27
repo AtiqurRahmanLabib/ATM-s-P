@@ -27,11 +27,25 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Mahi's Portfolio — Setup Pending Branding Sign-Off",
-    template: "%s | Mahi's Portfolio",
+    default: "Atikur Rahman — IT Support & Junior System Engineer",
+    template: "%s | Atikur Rahman",
   },
   description:
-    "Frontend-only Next.js portfolio foundation initialized from approved architecture and design tokens.",
+    "Portfolio of Atikur Rahman, an IT Support & Junior System Engineer focused on Linux administration, networking, server setup, virtualization, and hands-on infrastructure labs.",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Atikur Rahman",
+    title: "Atikur Rahman — IT Support & Junior System Engineer",
+    description:
+      "Portfolio of Atikur Rahman, an IT Support & Junior System Engineer focused on Linux administration, networking, server setup, virtualization, and hands-on infrastructure labs.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Atikur Rahman — IT Support & Junior System Engineer",
+    description:
+      "Portfolio of Atikur Rahman, an IT Support & Junior System Engineer focused on Linux administration, networking, server setup, virtualization, and hands-on infrastructure labs.",
+  },
 };
 
 export const viewport: Viewport = {
@@ -48,6 +62,7 @@ export default function RootLayout({
     <html
       lang="en"
       className={`dark ${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+      suppressHydrationWarning
     >
       <body className="min-h-screen bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
         <a
@@ -57,7 +72,7 @@ export default function RootLayout({
           Skip to main content
         </a>
         <Header />
-        <main id="main-content" className="min-h-screen">
+        <main id="main-content" tabIndex={-1} className="min-h-screen focus:outline-none">
           {children}
         </main>
         <Footer />

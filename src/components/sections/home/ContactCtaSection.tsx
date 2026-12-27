@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Mail, MapPin } from "lucide-react";
+import { CONTACT_INFO } from "@/data/contact";
 
 export default function ContactCtaSection() {
   return (
@@ -29,7 +30,7 @@ export default function ContactCtaSection() {
                 className="h-4 w-4 shrink-0 text-primary stroke-[1.75]"
                 aria-hidden="true"
               />
-              <span>Dhaka, Bangladesh (UTC+6)</span>
+              <span>{CONTACT_INFO.timezoneLabel}</span>
             </p>
           </div>
 
