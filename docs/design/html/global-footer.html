@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Footer Component — Atikur Rahman</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#090E17',
+        'elevated-card': '#111C2C',
+        'border-slate': '#1D293B',
+        'electric-cyan': '#16B8C9',
+        'accent-blue': '#3B82F6',
+        'text-primary': '#F8FAFC',
+        'text-secondary': '#94A3B8',
+        'primary': '#16B8C9',
+        'on-primary': '#090E17',
+        'primary-container': '#00363C',
+        'on-primary-container': '#92F1FF',
+        'secondary': '#3B82F6',
+        'on-secondary': '#090E17',
+        'secondary-container': '#002E6A',
+        'on-secondary-container': '#D8E2FF',
+        'surface': '#090E17',
+        'on-surface': '#F8FAFC',
+        'surface-container': '#111C2C',
+        'surface-container-high': '#17253A',
+        'surface-variant': '#111C2C',
+        'on-surface-variant': '#94A3B8',
+        'outline': '#1D293B',
+        'outline-variant': '#263142',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'error': '#EF4444',
+        'on-error': '#410004',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.24px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased p-gutter-xl space-y-gutter-xl">
+
+  <div class="space-y-gutter-sm">
+    <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">GLOBAL FOOTER // 4-COLUMN DESKTOP &amp; STACKED MOBILE</span>
+  </div>
+
+  <!-- COMPONENT: footer-default -->
+  <footer data-component-id="footer-default" data-component-type="footer" data-component-variant="default" class="bg-surface border-t border-outline">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
+
+        <!-- COLUMN 1: BRAND -->
+        <div class="lg:col-span-4 space-y-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded bg-primary-container border border-outline flex items-center justify-center text-primary shrink-0">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">AR</span>
+            </div>
+            <span class="font-title text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">ATIKUR RAHMAN</span>
+          </div>
+          <p class="font-label text-label-md text-primary" data-design-text-token="label-md">IT Support &amp; Junior System Engineer</p>
+          <p class="text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+            Building practical skills in Linux system administration, IT infrastructure, server configuration, virtualization, and technical support.
+          </p>
+        </div>
+
+        <!-- COLUMN 2: QUICK LINKS -->
+        <div class="lg:col-span-2 space-y-gutter-sm">
+          <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">QUICK LINKS</span>
+          <ul class="space-y-gutter-xs text-body-md">
+            <li><a href="#home" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="body-md">Home</a></li>
+            <li><a href="#about" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="body-md">About</a></li>
+            <li><a href="#skills" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="body-md">Skills</a></li>
+            <li><a href="#experience" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="body-md">Experience</a></li>
+            <li><a href="#projects" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="body-md">Projects</a></li>
+            <li><a href="#services" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="body-md">Services</a></li>
+            <li><a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="body-md">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 3: TECHNICAL FOCUS -->
+        <div class="lg:col-span-3 space-y-gutter-sm">
+          <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">TECHNICAL FOCUS</span>
+          <ul class="space-y-gutter-xs text-body-md">
+            <li class="text-on-surface-variant" data-design-text-token="body-md">Linux Administration</li>
+            <li class="text-on-surface-variant" data-design-text-token="body-md">Networking</li>
+            <li class="text-on-surface-variant" data-design-text-token="body-md">Servers</li>
+            <li class="text-on-surface-variant" data-design-text-token="body-md">Virtualization</li>
+            <li class="text-on-surface-variant" data-design-text-token="body-md">IT Support</li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 4: CONNECT -->
+        <div class="lg:col-span-3 space-y-gutter-sm">
+          <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">CONNECT</span>
+          <p class="text-body-md text-on-surface" data-design-text-token="body-md">Email: [email placeholder]</p>
+          <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Location: Dhaka, Bangladesh</p>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="#github-placeholder" aria-label="GitHub profile placeholder" class="w-9 h-9 rounded bg-surface-container border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+            </a>
+            <a href="#linkedin-placeholder" aria-label="LinkedIn profile placeholder" class="w-9 h-9 rounded bg-surface-container border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">work</span>
+            </a>
+            <a href="#contact" aria-label="Contact email placeholder" class="w-9 h-9 rounded bg-surface-container border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BOTTOM BAR -->
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">© 2026 Atikur Rahman. All rights reserved.</span>
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Portfolio · Dhaka, Bangladesh</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>

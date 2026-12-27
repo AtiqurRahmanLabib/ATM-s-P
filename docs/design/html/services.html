@@ -1,0 +1,649 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Atikur Rahman — IT Support &amp; Junior System Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#090E17',
+        'elevated-card': '#111C2C',
+        'border-slate': '#1D293B',
+        'electric-cyan': '#16B8C9',
+        'accent-blue': '#3B82F6',
+        'text-primary': '#F8FAFC',
+        'text-secondary': '#94A3B8',
+        'primary': '#16B8C9',
+        'on-primary': '#090E17',
+        'primary-container': '#00363C',
+        'on-primary-container': '#92F1FF',
+        'secondary': '#3B82F6',
+        'on-secondary': '#090E17',
+        'secondary-container': '#002E6A',
+        'on-secondary-container': '#D8E2FF',
+        'surface': '#090E17',
+        'on-surface': '#F8FAFC',
+        'surface-container': '#111C2C',
+        'surface-container-high': '#17253A',
+        'surface-variant': '#111C2C',
+        'on-surface-variant': '#94A3B8',
+        'outline': '#1D293B',
+        'outline-variant': '#263142',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'error': '#EF4444',
+        'on-error': '#410004',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.24px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER (Shared Shell) -->
+    <header data-component-id="navigation-default" data-component-type="navigation" data-component-variant="default" class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm shrink-0">
+          <div class="w-9 h-9 rounded bg-primary-container border border-outline flex items-center justify-center text-primary shrink-0">
+            <span class="font-label text-label-md" data-design-text-token="label-md">AR</span>
+          </div>
+          <div class="min-w-0">
+            <span class="font-title text-title-md text-on-surface tracking-tight block leading-none whitespace-nowrap" data-design-text-token="title-md">ATIKUR RAHMAN</span>
+            <span class="hidden sm:block font-label text-label-sm text-on-surface-variant tracking-wider mt-0.5 whitespace-nowrap" data-design-text-token="label-sm">IT SUPPORT &amp; SYSTEM ENGINEERING</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#experience" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#projects" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#services" aria-current="page" class="text-primary font-body font-medium border-b-2 border-primary py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Services</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-body font-medium transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface whitespace-nowrap">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-controls="mobile-drawer" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION DRAWER (Shared Shell) -->
+    <dialog id="mobile-drawer" data-component-id="drawer-left" data-component-type="drawer" data-component-variant="left" aria-labelledby="mobile-drawer-title" class="m-0 ml-auto h-full max-h-full w-80 max-w-full bg-surface-container text-on-surface border-l border-outline p-0 backdrop:bg-surface/80">
+      <div class="flex flex-col h-full">
+        <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-outline">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+            <h2 id="mobile-drawer-title" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">ATIKUR RAHMAN</h2>
+          </div>
+          <button id="mobile-menu-close" type="button" aria-label="Close navigation" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface border border-outline text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+        <nav class="p-gutter-md space-y-1 flex-1" aria-label="Mobile navigation">
+          <a href="#home" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Home</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">01</span>
+          </a>
+          <a href="#about" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">About</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">02</span>
+          </a>
+          <a href="#skills" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Skills</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">03</span>
+          </a>
+          <a href="#experience" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Experience</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">04</span>
+          </a>
+          <a href="#projects" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Projects</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">05</span>
+          </a>
+          <a href="#services" aria-current="page" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded bg-surface-container-high text-primary border border-outline font-body font-medium">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Services</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">06</span>
+          </a>
+          <a href="#contact" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">07</span>
+          </a>
+        </nav>
+        <footer class="p-gutter-lg border-t border-outline">
+          <a href="#contact" class="mobile-nav-link w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body font-medium hover:bg-on-primary-container">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+        </footer>
+      </div>
+    </dialog>
+
+    <main class="flex-1">
+
+      <!-- PAGE HERO -->
+      <section class="border-b border-outline bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-lg">
+          <nav data-component-id="breadcrumb-standard" data-component-type="breadcrumb" data-component-variant="standard" aria-label="Breadcrumb">
+            <ol class="flex flex-wrap items-center gap-gutter-sm font-label">
+              <li class="inline-flex items-center gap-gutter-sm">
+                <a href="#home" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+                  <span class="text-label-md" data-design-text-token="label-md">Home</span>
+                </a>
+                <span class="text-on-surface-variant" aria-hidden="true">/</span>
+              </li>
+              <li aria-current="page" class="text-primary">
+                <span class="text-label-md" data-design-text-token="label-md">Services</span>
+              </li>
+            </ol>
+          </nav>
+
+          <div class="max-w-3xl space-y-gutter-md">
+            <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">WHAT I CAN HELP WITH</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              IT Support &amp; Infrastructure Services.
+            </h1>
+            <p class="text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Practical technical services grounded in hands-on Linux administration, Windows and hardware troubleshooting, server configuration, local networking, and virtualization labs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICE CARDS (10 Services in 2-Column Grid) -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-xl">
+          <div class="space-y-gutter-xs">
+            <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">PRACTICAL CAPABILITIES</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Technical Services</h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+
+            <!-- 1. IT Support & Troubleshooting -->
+            <article class="bg-surface-container border border-outline hover:border-primary transition-colors duration-state-change rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="space-y-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">support_agent</span>
+                  </div>
+                  <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">END-USER &amp; DESKTOP</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">IT Support &amp; Troubleshooting</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Day-to-day desktop, software, peripheral, and connectivity troubleshooting for workstations and office environments.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Windows / Linux</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Drivers &amp; Printers</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Mail &amp; Office Tools</span>
+              </div>
+            </article>
+
+            <!-- 2. Windows Installation & Configuration -->
+            <article class="bg-surface-container border border-outline hover:border-primary transition-colors duration-state-change rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="space-y-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-surface border border-outline flex items-center justify-center text-secondary shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">laptop_windows</span>
+                  </div>
+                  <span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">OS DEPLOYMENT</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Windows Installation &amp; Configuration</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Clean Windows OS installation, disk partitioning, driver setup, user account configuration, and essential software provisioning.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Windows 10 / 11</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Disk Partitioning</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">System Drivers</span>
+              </div>
+            </article>
+
+            <!-- 3. Linux Installation & Configuration -->
+            <article class="bg-surface-container border border-outline hover:border-primary transition-colors duration-state-change rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="space-y-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">terminal</span>
+                  </div>
+                  <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">LINUX WORKSTATIONS</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Linux Installation &amp; Configuration</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Installation and initial configuration of Linux distributions including package management, users, groups, and shell environments.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Ubuntu / Debian</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">RHEL / Rocky / Alma</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">APT / DNF</span>
+              </div>
+            </article>
+
+            <!-- 4. Linux Server Setup & Administration -->
+            <article class="bg-surface-container border border-outline hover:border-primary transition-colors duration-state-change rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="space-y-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">dns</span>
+                  </div>
+                  <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">SYSTEM ADMINISTRATION</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Linux Server Setup &amp; Administration</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Server provisioning, SSH access setup, systemd service management, storage/LVM basics, cron scheduling, and UFW firewall rules.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">SSH</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">systemd</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">UFW / firewalld</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">LVM</span>
+              </div>
+            </article>
+
+            <!-- 5. Apache Web Server & WordPress Hosting -->
+            <article class="bg-surface-container border border-outline hover:border-primary transition-colors duration-state-change rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="space-y-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">public</span>
+                  </div>
+                  <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">WEB HOSTING STACK</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Apache Web Server &amp; WordPress Hosting</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Setting up Apache or Nginx virtual hosts, PHP runtime modules, MariaDB/MySQL databases, and WordPress site deployments on Linux.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Apache / Nginx</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">PHP</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">MariaDB / MySQL</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">WordPress</span>
+              </div>
+            </article>
+
+            <!-- 6. Samba & NFS File Sharing -->
+            <article class="bg-surface-container border border-outline hover:border-primary transition-colors duration-state-change rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="space-y-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-surface border border-outline flex items-center justify-center text-secondary shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">folder_shared</span>
+                  </div>
+                  <span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">FILE SERVICES</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Samba &amp; NFS File Sharing</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Configuring centralized file shares on Linux for Windows and Linux clients with user and group permission controls.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Samba (SMB)</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">NFS</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Linux Permissions</span>
+              </div>
+            </article>
+
+            <!-- 7. Network Setup & Configuration -->
+            <article class="bg-surface-container border border-outline hover:border-primary transition-colors duration-state-change rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="space-y-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">lan</span>
+                  </div>
+                  <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">LAN &amp; CONNECTIVITY</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Network Setup &amp; Configuration</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Local area network setup, static IP addressing, router and switch configuration, DNS/DHCP basics, and connectivity diagnostics.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">TCP/IP</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">DNS / DHCP</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">LAN Switching</span>
+              </div>
+            </article>
+
+            <!-- 8. Virtual Machine Setup & Management -->
+            <article class="bg-surface-container border border-outline hover:border-primary transition-colors duration-state-change rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="space-y-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">deployed_code</span>
+                  </div>
+                  <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">VIRTUALIZATION</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Virtual Machine Setup &amp; Management</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Creating and managing virtual machines and containers for testing, isolated lab networks, and snapshot-based recovery.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">VMware / VirtualBox</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">KVM / LXC</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Proxmox</span>
+              </div>
+            </article>
+
+            <!-- 9. CCTV & NVR Setup -->
+            <article class="bg-surface-container border border-outline hover:border-primary transition-colors duration-state-change rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="space-y-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-surface border border-outline flex items-center justify-center text-secondary shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">videocam</span>
+                  </div>
+                  <span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">SURVEILLANCE</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">CCTV &amp; NVR Setup</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Installing IP cameras over PoE switches, assigning static IP addresses, configuring NVR channels, and setting recording schedules.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">IP Cameras</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">NVR</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">PoE Switch</span>
+              </div>
+            </article>
+
+            <!-- 10. Computer Hardware Installation & Troubleshooting -->
+            <article class="bg-surface-container border border-outline hover:border-primary transition-colors duration-state-change rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="space-y-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">memory</span>
+                  </div>
+                  <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">HARDWARE</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Computer Hardware Installation &amp; Troubleshooting</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Desktop assembly, RAM and SSD/HDD upgrades, BIOS/UEFI checks, and diagnosing common hardware faults.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">PC Assembly</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">RAM / SSD Upgrades</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">BIOS / UEFI</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: PREFERRED TECHNICAL AREAS -->
+      <section class="border-b border-outline bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-lg">
+          <div class="space-y-gutter-xs">
+            <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">CORE FOCUS</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Preferred Technical Areas</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <div class="p-gutter-lg rounded-lg bg-surface border border-primary/40 space-y-gutter-xs h-full">
+              <span class="material-symbols-outlined text-[24px] text-primary block" aria-hidden="true">terminal</span>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Linux Administration</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">User management, permissions, systemd services, and shell administration.</p>
+            </div>
+            <div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+              <span class="material-symbols-outlined text-[24px] text-primary block" aria-hidden="true">hub</span>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">IT Infrastructure</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Workstations, local networking, hardware, and office connectivity.</p>
+            </div>
+            <div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+              <span class="material-symbols-outlined text-[24px] text-secondary block" aria-hidden="true">dns</span>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Server Administration</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Web servers, file sharing services, databases, and host firewalls.</p>
+            </div>
+            <div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+              <span class="material-symbols-outlined text-[24px] text-primary block" aria-hidden="true">deployed_code</span>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Virtualization</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Virtual machines, containers, virtual bridges, and lab snapshots.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: HOW I WORK (Proposed Service Workflow) -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div class="space-y-gutter-xs">
+              <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">PROPOSED SERVICE WORKFLOW</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">How I Work</h2>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Proposed approach for technical tasks</span>
+          </div>
+
+          <ol class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <li class="p-gutter-lg rounded-lg bg-surface-container border border-outline space-y-gutter-sm h-full">
+              <span class="inline-block px-2 py-0.5 rounded-sm bg-surface border border-outline font-label text-label-sm text-primary" data-design-text-token="label-sm">STEP 1</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Understand the technical requirement</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Clarify the goal, constraints, and scope of the issue or setup request.</p>
+            </li>
+            <li class="p-gutter-lg rounded-lg bg-surface-container border border-outline space-y-gutter-sm h-full">
+              <span class="inline-block px-2 py-0.5 rounded-sm bg-surface border border-outline font-label text-label-sm text-primary" data-design-text-token="label-sm">STEP 2</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Assess the environment</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Review the existing OS, hardware, network settings, and service status.</p>
+            </li>
+            <li class="p-gutter-lg rounded-lg bg-surface-container border border-outline space-y-gutter-sm h-full">
+              <span class="inline-block px-2 py-0.5 rounded-sm bg-surface border border-outline font-label text-label-sm text-primary" data-design-text-token="label-sm">STEP 3</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Configure or troubleshoot</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Apply clean configuration changes or isolate and resolve the root fault.</p>
+            </li>
+            <li class="p-gutter-lg rounded-lg bg-surface-container border border-outline space-y-gutter-sm h-full">
+              <span class="inline-block px-2 py-0.5 rounded-sm bg-surface border border-outline font-label text-label-sm text-primary" data-design-text-token="label-sm">STEP 4</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Verify and document the result</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Test connectivity, permissions, and service health, and record key settings.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- SECTION: CTA -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md">
+          <div class="bg-surface-container border border-outline rounded-lg p-gutter-xl lg:p-section-sm flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+            <div class="space-y-gutter-sm max-w-2xl">
+              <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">GET IN TOUCH</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                Need Technical IT Support?
+              </h2>
+            </div>
+            <div class="shrink-0">
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-body font-medium transition-colors duration-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+                <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (Shared Shell) -->
+    <footer data-component-id="footer-default" data-component-type="footer" data-component-variant="default" class="bg-surface-container">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
+
+          <div class="md:col-span-5 space-y-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Atikur Rahman</span>
+            </div>
+            <p class="font-label text-label-md text-primary" data-design-text-token="label-md">IT Support &amp; Junior System Engineer</p>
+            <p class="text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+              Linux System Administration, Networking, Server Setup, Virtualization, and Enterprise Technical Support.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 space-y-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">PAGES</span>
+            <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs text-body-md">
+              <li><a href="#home" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Home</a></li>
+              <li><a href="#about" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">About</a></li>
+              <li><a href="#skills" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Skills</a></li>
+              <li><a href="#experience" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Experience</a></li>
+              <li><a href="#projects" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Projects</a></li>
+              <li><a href="#services" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Services</a></li>
+              <li><a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4 space-y-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">CONTACT &amp; LINKS</span>
+            <p class="text-body-md text-on-surface" data-design-text-token="body-md">Email: [email placeholder]</p>
+            <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Location: Dhaka, Bangladesh</p>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <a href="#github-placeholder" aria-label="GitHub profile placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+              </a>
+              <a href="#linkedin-placeholder" aria-label="LinkedIn profile placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">work</span>
+              </a>
+              <a href="#contact" aria-label="Contact email placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">© 2026 Atikur Rahman. All rights reserved.</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Dhaka, Bangladesh</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const openBtn = document.getElementById('mobile-menu-open');
+      const closeBtn = document.getElementById('mobile-menu-close');
+      const drawer = document.getElementById('mobile-drawer');
+      if (openBtn && closeBtn && drawer) {
+        openBtn.addEventListener('click', () => {
+          if (typeof drawer.showModal === 'function') {
+            drawer.showModal();
+            openBtn.setAttribute('aria-expanded', 'true');
+          }
+        });
+        const closeDrawer = () => {
+          if (drawer.open) drawer.close();
+          openBtn.setAttribute('aria-expanded', 'false');
+        };
+        closeBtn.addEventListener('click', closeDrawer);
+        drawer.addEventListener('click', (e) => { if (e.target === drawer) closeDrawer(); });
+        drawer.querySelectorAll('.mobile-nav-link').forEach((link) => link.addEventListener('click', closeDrawer));
+      }
+    })();
+  </script>
+
+
+</body></html>

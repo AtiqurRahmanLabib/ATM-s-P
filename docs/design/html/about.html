@@ -1,0 +1,671 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Atikur Rahman — IT Support &amp; Junior System Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#090E17',
+        'elevated-card': '#111C2C',
+        'border-slate': '#1D293B',
+        'electric-cyan': '#16B8C9',
+        'accent-blue': '#3B82F6',
+        'text-primary': '#F8FAFC',
+        'text-secondary': '#94A3B8',
+        'primary': '#16B8C9',
+        'on-primary': '#090E17',
+        'primary-container': '#00363C',
+        'on-primary-container': '#92F1FF',
+        'secondary': '#3B82F6',
+        'on-secondary': '#090E17',
+        'secondary-container': '#002E6A',
+        'on-secondary-container': '#D8E2FF',
+        'surface': '#090E17',
+        'on-surface': '#F8FAFC',
+        'surface-container': '#111C2C',
+        'surface-container-high': '#17253A',
+        'surface-variant': '#111C2C',
+        'on-surface-variant': '#94A3B8',
+        'outline': '#1D293B',
+        'outline-variant': '#263142',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'error': '#EF4444',
+        'on-error': '#410004',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.24px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER (Shared Shell) -->
+    <header data-component-id="navigation-default" data-component-type="navigation" data-component-variant="default" class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm shrink-0">
+          <div class="w-9 h-9 rounded bg-primary-container border border-outline flex items-center justify-center text-primary shrink-0">
+            <span class="font-label text-label-md" data-design-text-token="label-md">AR</span>
+          </div>
+          <div class="min-w-0">
+            <span class="font-title text-title-md text-on-surface tracking-tight block leading-none whitespace-nowrap" data-design-text-token="title-md">ATIKUR RAHMAN</span>
+            <span class="hidden sm:block font-label text-label-sm text-on-surface-variant tracking-wider mt-0.5 whitespace-nowrap" data-design-text-token="label-sm">IT SUPPORT &amp; SYSTEM ENGINEERING</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" aria-current="page" class="text-primary font-body font-medium border-b-2 border-primary py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#experience" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#projects" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#services" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Services</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-body font-medium transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface whitespace-nowrap">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-controls="mobile-drawer" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION DRAWER (Shared Shell) -->
+    <dialog id="mobile-drawer" data-component-id="drawer-left" data-component-type="drawer" data-component-variant="left" aria-labelledby="mobile-drawer-title" class="m-0 ml-auto h-full max-h-full w-80 max-w-full bg-surface-container text-on-surface border-l border-outline p-0 backdrop:bg-surface/80">
+      <div class="flex flex-col h-full">
+        <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-outline">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+            <h2 id="mobile-drawer-title" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">ATIKUR RAHMAN</h2>
+          </div>
+          <button id="mobile-menu-close" type="button" aria-label="Close navigation" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface border border-outline text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+        <nav class="p-gutter-md space-y-1 flex-1" aria-label="Mobile navigation">
+          <a href="#home" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Home</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">01</span>
+          </a>
+          <a href="#about" aria-current="page" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded bg-surface-container-high text-primary border border-outline font-body font-medium">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">About</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">02</span>
+          </a>
+          <a href="#skills" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Skills</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">03</span>
+          </a>
+          <a href="#experience" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Experience</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">04</span>
+          </a>
+          <a href="#projects" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Projects</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">05</span>
+          </a>
+          <a href="#services" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Services</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">06</span>
+          </a>
+          <a href="#contact" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">07</span>
+          </a>
+        </nav>
+        <footer class="p-gutter-lg border-t border-outline">
+          <a href="#contact" class="mobile-nav-link w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body font-medium hover:bg-on-primary-container">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+        </footer>
+      </div>
+    </dialog>
+
+    <main class="flex-1">
+
+      <!-- SECTION 1 — PAGE HERO -->
+      <section class="border-b border-outline bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-lg">
+          <nav data-component-id="breadcrumb-standard" data-component-type="breadcrumb" data-component-variant="standard" aria-label="Breadcrumb">
+            <ol class="flex flex-wrap items-center gap-gutter-sm font-label">
+              <li class="inline-flex items-center gap-gutter-sm">
+                <a href="#home" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+                  <span class="text-label-md" data-design-text-token="label-md">Home</span>
+                </a>
+                <span class="text-on-surface-variant" aria-hidden="true">/</span>
+              </li>
+              <li aria-current="page" class="text-primary">
+                <span class="text-label-md" data-design-text-token="label-md">About</span>
+              </li>
+            </ol>
+          </nav>
+
+          <div class="max-w-3xl space-y-gutter-md">
+            <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">ABOUT ME</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              The Person Behind the Systems.
+            </h1>
+            <p class="text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Computer Science and Technology student, IT Support intern, and aspiring System Engineer focused on Linux administration, networking, server operations, and virtualization.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2 — PROFESSIONAL INTRODUCTION & SECTION 3 — PROFESSIONAL PROFILE -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Professional Introduction -->
+            <div class="lg:col-span-7 space-y-gutter-md">
+              <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">01 // INTRODUCTION</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                Professional Background
+              </h2>
+              <div class="space-y-gutter-md text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                <p data-design-text-token="body-lg">
+                  I am Atikur Rahman, an IT Support &amp; Junior System Engineer based in Dhaka, Bangladesh. I am currently in the final semester of my Diploma in Engineering in Computer Science and Technology at Infra Polytechnic Institute, Barisal.
+                </p>
+                <p data-design-text-token="body-lg">
+                  My practical experience includes an IT Support Internship at Shohoz.com in Dhaka (October–December 2026), where I supported everyday IT operations, workstation setup, and hardware and network troubleshooting.
+                </p>
+                <p data-design-text-token="body-lg">
+                  Alongside academic coursework and technical support, I build hands-on lab environments covering Linux web servers, Samba and NFS file sharing, Proxmox virtualization, segmented networking, and CCTV/NVR systems.
+                </p>
+              </div>
+            </div>
+
+            <!-- Professional Profile Card -->
+            <div class="lg:col-span-5">
+              <aside aria-label="Professional Profile" class="bg-surface-container border border-outline rounded-lg p-gutter-lg space-y-gutter-lg">
+                <div class="flex items-center gap-gutter-md pb-gutter-md border-b border-outline">
+                  <div class="w-16 h-16 rounded-md bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[28px]" aria-hidden="true">person</span>
+                  </div>
+                  <div>
+                    <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">PROFILE_SUMMARY</span>
+                    <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Atikur Rahman</h3>
+                    <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Portrait placeholder · Photo pending</p>
+                  </div>
+                </div>
+
+                <dl class="space-y-gutter-md">
+                  <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-gutter-sm border-b border-outline">
+                    <dt class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Full Name</dt>
+                    <dd class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Atikur Rahman</dd>
+                  </div>
+                  <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-gutter-sm border-b border-outline">
+                    <dt class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Professional Title</dt>
+                    <dd class="font-body text-body-md text-on-surface sm:text-right" data-design-text-token="body-md">IT Support &amp; Junior System Engineer</dd>
+                  </div>
+                  <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-gutter-sm border-b border-outline">
+                    <dt class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Location</dt>
+                    <dd class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Dhaka, Bangladesh</dd>
+                  </div>
+                  <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-gutter-sm border-b border-outline">
+                    <dt class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Education</dt>
+                    <dd class="font-body text-body-md text-on-surface sm:text-right" data-design-text-token="body-md">Diploma in Engineering, Computer Science &amp; Technology</dd>
+                  </div>
+                  <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-gutter-sm border-b border-outline">
+                    <dt class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Institution</dt>
+                    <dd class="font-body text-body-md text-on-surface sm:text-right" data-design-text-token="body-md">Infra Polytechnic Institute, Barisal</dd>
+                  </div>
+                  <div class="flex flex-col sm:flex-row sm:justify-between gap-1">
+                    <dt class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Academic Status</dt>
+                    <dd class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Final semester</dd>
+                  </div>
+                </dl>
+              </aside>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 — PROFESSIONAL INTERESTS -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-xl">
+          <div class="max-w-2xl">
+            <span class="block font-label text-label-md text-primary uppercase tracking-wider mb-gutter-sm" data-design-text-token="label-md">02 // FOCUS_AREAS</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface mb-gutter-sm" data-design-text-token="headline-lg">
+              Professional Interests
+            </h2>
+            <p class="text-body-lg text-on-surface-variant" data-design-text-token="body-lg">
+              Core infrastructure domains where I focus my daily study, lab builds, and technical support work.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-surface-container border border-outline rounded-md p-gutter-lg flex items-start gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+              <div class="w-10 h-10 rounded bg-primary-container border border-outline flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">terminal</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface mb-1" data-design-text-token="title-md">Linux System Administration</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">CLI operations, systemd services, user permissions, and shell automation.</p>
+              </div>
+            </article>
+
+            <article class="bg-surface-container border border-outline rounded-md p-gutter-lg flex items-start gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+              <div class="w-10 h-10 rounded bg-secondary-container border border-outline flex items-center justify-center text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">hub</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface mb-1" data-design-text-token="title-md">IT Infrastructure</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">End-to-end workstation, server, storage, and local network readiness.</p>
+              </div>
+            </article>
+
+            <article class="bg-surface-container border border-outline rounded-md p-gutter-lg flex items-start gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+              <div class="w-10 h-10 rounded bg-primary-container border border-outline flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dns</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface mb-1" data-design-text-token="title-md">Server Administration</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Web stacks, file sharing protocols (Samba/NFS), and service uptime.</p>
+              </div>
+            </article>
+
+            <article class="bg-surface-container border border-outline rounded-md p-gutter-lg flex items-start gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+              <div class="w-10 h-10 rounded bg-secondary-container border border-outline flex items-center justify-center text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">lan</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface mb-1" data-design-text-token="title-md">Networking</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">IP subnetting, VLANs, DNS/DHCP, routing, and connectivity diagnostics.</p>
+              </div>
+            </article>
+
+            <article class="bg-surface-container border border-outline rounded-md p-gutter-lg flex items-start gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+              <div class="w-10 h-10 rounded bg-primary-container border border-outline flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">deployed_code</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface mb-1" data-design-text-token="title-md">Virtualization</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Proxmox VE, KVM virtual machines, LXC containers, and lab snapshots.</p>
+              </div>
+            </article>
+
+            <article class="bg-surface-container border border-outline rounded-md p-gutter-lg flex items-start gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+              <div class="w-10 h-10 rounded bg-secondary-container border border-outline flex items-center justify-center text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">support_agent</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface mb-1" data-design-text-token="title-md">Technical Support</h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Hardware diagnostics, OS troubleshooting, and clear user communication.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5 — EDUCATION TIMELINE -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-xl">
+          <div class="max-w-2xl">
+            <span class="block font-label text-label-md text-primary uppercase tracking-wider mb-gutter-sm" data-design-text-token="label-md">03 // EDUCATION</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Education Timeline
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article data-component-id="card-education" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline rounded-md p-gutter-lg flex flex-col justify-between h-full">
+              <div>
+                <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                  <div class="w-10 h-10 rounded bg-primary-container border border-outline flex items-center justify-center text-primary">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+                  </div>
+                  <span class="px-gutter-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Final Semester</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface mb-1" data-design-text-token="title-lg">
+                  Diploma in Engineering: Computer Science and Technology
+                </h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Infra Polytechnic Institute, Barisal
+                </p>
+              </div>
+              <p class="font-label text-label-sm text-primary pt-gutter-md mt-gutter-md border-t border-outline" data-design-text-token="label-sm">
+                STATUS: FINAL SEMESTER
+              </p>
+            </article>
+
+            <article data-component-id="card-education" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline rounded-md p-gutter-lg flex flex-col justify-between h-full">
+              <div>
+                <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                  <div class="w-10 h-10 rounded bg-secondary-container border border-outline flex items-center justify-center text-secondary">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+                  </div>
+                  <span class="px-gutter-sm py-0.5 rounded-full bg-surface border border-outline text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Completed 2022</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface mb-1" data-design-text-token="title-lg">
+                  Secondary School Certificate (SSC)
+                </h3>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Science Group
+                </p>
+              </div>
+              <p class="font-label text-label-sm text-on-surface pt-gutter-md mt-gutter-md border-t border-outline" data-design-text-token="label-sm">
+                RESULT: GPA 4.86 / 5.00
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6 — TRAINING AND DEVELOPMENT & SECTION 7 — CURRENT LEARNING -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Section 6: Completed Training Courses -->
+            <div class="lg:col-span-6 space-y-gutter-lg">
+              <div>
+                <span class="block font-label text-label-md text-primary uppercase tracking-wider mb-gutter-sm" data-design-text-token="label-md">04 // TRAINING_&amp;_DEVELOPMENT</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface mb-gutter-sm" data-design-text-token="headline-lg">
+                  Completed Training Courses
+                </h2>
+                <div class="p-gutter-md rounded-md bg-surface-container border border-outline flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-warning shrink-0 mt-0.5" aria-hidden="true">info</span>
+                  <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                    These are completed online training courses from CSL Academy, not verified official vendor certifications.
+                  </p>
+                </div>
+              </div>
+
+              <div class="space-y-gutter-md">
+                <article data-component-id="card-certification" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline rounded-md p-gutter-lg">
+                  <div class="flex items-center justify-between gap-gutter-sm mb-gutter-sm">
+                    <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">CSL ACADEMY · ONLINE COURSE</span>
+                    <span class="px-gutter-sm py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Completed Training</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-on-surface mb-1" data-design-text-token="title-md">
+                    Red Hat Certified System Administrator (RHCSA)
+                  </h3>
+                  <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                    Completed online training course covering RHEL administration, storage, permissions, and service management.
+                  </p>
+                </article>
+
+                <article data-component-id="card-certification" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline rounded-md p-gutter-lg">
+                  <div class="flex items-center justify-between gap-gutter-sm mb-gutter-sm">
+                    <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">CSL ACADEMY · ONLINE COURSE</span>
+                    <span class="px-gutter-sm py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Completed Training</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-on-surface mb-1" data-design-text-token="title-md">
+                    IT Essentials
+                  </h3>
+                  <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                    Completed online training course covering computer hardware, operating systems, networking fundamentals, and troubleshooting.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <!-- Section 7: Current Learning -->
+            <div class="lg:col-span-6 space-y-gutter-lg">
+              <div>
+                <span class="block font-label text-label-md text-secondary uppercase tracking-wider mb-gutter-sm" data-design-text-token="label-md">05 // IN_PROGRESS</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface mb-gutter-sm" data-design-text-token="headline-lg">
+                  Current Learning
+                </h2>
+                <div class="p-gutter-md rounded-md bg-surface-container border border-outline flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5" aria-hidden="true">pending</span>
+                  <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                    Active study tracks currently in progress—not yet completed qualifications.
+                  </p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+                <div class="bg-surface-container border border-outline rounded-md p-gutter-lg flex flex-col justify-between h-full">
+                  <div>
+                    <span class="font-label text-label-sm text-secondary uppercase block mb-gutter-xs" data-design-text-token="label-sm">CURRENTLY LEARNING</span>
+                    <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">CCNA</h3>
+                  </div>
+                  <p class="text-body-md text-on-surface-variant mt-gutter-sm" data-design-text-token="body-md">Enterprise routing, switching, VLANs, and IP services.</p>
+                </div>
+
+                <div class="bg-surface-container border border-outline rounded-md p-gutter-lg flex flex-col justify-between h-full">
+                  <div>
+                    <span class="font-label text-label-sm text-secondary uppercase block mb-gutter-xs" data-design-text-token="label-sm">CURRENTLY LEARNING</span>
+                    <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">MikroTik RouterOS</h3>
+                  </div>
+                  <p class="text-body-md text-on-surface-variant mt-gutter-sm" data-design-text-token="body-md">Firewall rules, NAT, bandwidth queues, and VPN tunnels.</p>
+                </div>
+
+                <div class="bg-surface-container border border-outline rounded-md p-gutter-lg flex flex-col justify-between h-full">
+                  <div>
+                    <span class="font-label text-label-sm text-secondary uppercase block mb-gutter-xs" data-design-text-token="label-sm">CURRENTLY LEARNING</span>
+                    <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Proxmox</h3>
+                  </div>
+                  <p class="text-body-md text-on-surface-variant mt-gutter-sm" data-design-text-token="body-md">Cluster management, ZFS storage, and VM/LXC backups.</p>
+                </div>
+
+                <div class="bg-surface-container border border-outline rounded-md p-gutter-lg flex flex-col justify-between h-full">
+                  <div>
+                    <span class="font-label text-label-sm text-secondary uppercase block mb-gutter-xs" data-design-text-token="label-sm">CURRENTLY LEARNING</span>
+                    <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Red Hat Service Automation with Ansible</h3>
+                  </div>
+                  <p class="text-body-md text-on-surface-variant mt-gutter-sm" data-design-text-token="body-md">Playbooks, inventory management, and configuration automation.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8 — CAREER DIRECTION & SECTION 9 — CTA -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md">
+          <div class="bg-surface-container border border-outline rounded-lg p-gutter-xl lg:p-section-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-8 space-y-gutter-md">
+              <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">06 // CAREER_DIRECTION</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                Growing Toward System &amp; Infrastructure Engineering
+              </h2>
+              <p class="text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                My goal is to contribute in IT Support and Junior System Engineer roles where I can apply and deepen my skills in Linux administration, IT infrastructure, server management, and virtualization while supporting reliable operations.
+              </p>
+            </div>
+            <div class="lg:col-span-4 flex flex-wrap lg:justify-end gap-gutter-md">
+              <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-body font-medium transition-colors duration-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+                <span class="text-label-lg font-medium" data-design-text-token="label-lg">View Projects</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#contact" data-component-id="button-outline" data-component-type="button" data-component-variant="outline" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-surface-container text-on-surface border border-outline font-body font-medium transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (Shared Shell) -->
+    <footer data-component-id="footer-default" data-component-type="footer" data-component-variant="default" class="bg-surface-container">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
+
+          <div class="md:col-span-5 space-y-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Atikur Rahman</span>
+            </div>
+            <p class="font-label text-label-md text-primary" data-design-text-token="label-md">IT Support &amp; Junior System Engineer</p>
+            <p class="text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+              Linux System Administration, Networking, Server Setup, Virtualization, and Enterprise Technical Support.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 space-y-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">PAGES</span>
+            <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs text-body-md">
+              <li><a href="#home" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Home</a></li>
+              <li><a href="#about" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">About</a></li>
+              <li><a href="#skills" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Skills</a></li>
+              <li><a href="#experience" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Experience</a></li>
+              <li><a href="#projects" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Projects</a></li>
+              <li><a href="#services" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Services</a></li>
+              <li><a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4 space-y-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">CONTACT &amp; LINKS</span>
+            <p class="text-body-md text-on-surface" data-design-text-token="body-md">Email: [email placeholder]</p>
+            <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Location: Dhaka, Bangladesh</p>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <a href="#github-placeholder" aria-label="GitHub profile placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+              </a>
+              <a href="#linkedin-placeholder" aria-label="LinkedIn profile placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">work</span>
+              </a>
+              <a href="#contact" aria-label="Contact email placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">© 2026 Atikur Rahman. All rights reserved.</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Dhaka, Bangladesh</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const openBtn = document.getElementById('mobile-menu-open');
+      const closeBtn = document.getElementById('mobile-menu-close');
+      const drawer = document.getElementById('mobile-drawer');
+      if (!openBtn || !closeBtn || !drawer) return;
+
+      openBtn.addEventListener('click', () => {
+        if (typeof drawer.showModal === 'function') {
+          drawer.showModal();
+          openBtn.setAttribute('aria-expanded', 'true');
+        }
+      });
+
+      const closeDrawer = () => {
+        if (drawer.open) drawer.close();
+        openBtn.setAttribute('aria-expanded', 'false');
+      };
+
+      closeBtn.addEventListener('click', closeDrawer);
+      drawer.addEventListener('click', (e) => {
+        if (e.target === drawer) closeDrawer();
+      });
+      drawer.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', closeDrawer);
+      });
+    })();
+  </script>
+
+
+</body></html>

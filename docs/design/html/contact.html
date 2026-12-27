@@ -1,0 +1,614 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Atikur Rahman — IT Support &amp; Junior System Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#090E17',
+        'elevated-card': '#111C2C',
+        'border-slate': '#1D293B',
+        'electric-cyan': '#16B8C9',
+        'accent-blue': '#3B82F6',
+        'text-primary': '#F8FAFC',
+        'text-secondary': '#94A3B8',
+        'primary': '#16B8C9',
+        'on-primary': '#090E17',
+        'primary-container': '#00363C',
+        'on-primary-container': '#92F1FF',
+        'secondary': '#3B82F6',
+        'on-secondary': '#090E17',
+        'secondary-container': '#002E6A',
+        'on-secondary-container': '#D8E2FF',
+        'surface': '#090E17',
+        'on-surface': '#F8FAFC',
+        'surface-container': '#111C2C',
+        'surface-container-high': '#17253A',
+        'surface-variant': '#111C2C',
+        'on-surface-variant': '#94A3B8',
+        'outline': '#1D293B',
+        'outline-variant': '#263142',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'error': '#EF4444',
+        'on-error': '#410004',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.24px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER (Shared Shell) -->
+    <header data-component-id="navigation-default" data-component-type="navigation" data-component-variant="default" class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm shrink-0">
+          <div class="w-9 h-9 rounded bg-primary-container border border-outline flex items-center justify-center text-primary shrink-0">
+            <span class="font-label text-label-md" data-design-text-token="label-md">AR</span>
+          </div>
+          <div class="min-w-0">
+            <span class="font-title text-title-md text-on-surface tracking-tight block leading-none whitespace-nowrap" data-design-text-token="title-md">ATIKUR RAHMAN</span>
+            <span class="hidden sm:block font-label text-label-sm text-on-surface-variant tracking-wider mt-0.5 whitespace-nowrap" data-design-text-token="label-sm">IT SUPPORT &amp; SYSTEM ENGINEERING</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#experience" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#projects" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#services" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Services</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#contact-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-body font-medium transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface whitespace-nowrap">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-controls="mobile-drawer" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION DRAWER (Shared Shell) -->
+    <dialog id="mobile-drawer" data-component-id="drawer-left" data-component-type="drawer" data-component-variant="left" aria-labelledby="mobile-drawer-title" class="m-0 ml-auto h-full max-h-full w-80 max-w-full bg-surface-container text-on-surface border-l border-outline p-0 backdrop:bg-surface/80">
+      <div class="flex flex-col h-full">
+        <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-outline">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+            <h2 id="mobile-drawer-title" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">ATIKUR RAHMAN</h2>
+          </div>
+          <button id="mobile-menu-close" type="button" aria-label="Close navigation" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface border border-outline text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+        <nav class="p-gutter-md space-y-1 flex-1" aria-label="Mobile navigation">
+          <a href="#home" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Home</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">01</span>
+          </a>
+          <a href="#about" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">About</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">02</span>
+          </a>
+          <a href="#skills" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Skills</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">03</span>
+          </a>
+          <a href="#experience" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Experience</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">04</span>
+          </a>
+          <a href="#projects" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Projects</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">05</span>
+          </a>
+          <a href="#services" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Services</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">06</span>
+          </a>
+          <a href="#contact" aria-current="page" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded bg-surface-container-high text-primary border border-outline font-body font-medium">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">07</span>
+          </a>
+        </nav>
+        <footer class="p-gutter-lg border-t border-outline">
+          <a href="#contact-form" class="mobile-nav-link w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body font-medium hover:bg-on-primary-container">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+        </footer>
+      </div>
+    </dialog>
+
+    <main class="flex-1">
+
+      <!-- PAGE HERO -->
+      <section class="border-b border-outline bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-lg">
+          <nav data-component-id="breadcrumb-standard" data-component-type="breadcrumb" data-component-variant="standard" aria-label="Breadcrumb">
+            <ol class="flex flex-wrap items-center gap-gutter-sm font-label">
+              <li class="inline-flex items-center gap-gutter-sm">
+                <a href="#home" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+                  <span class="text-label-md" data-design-text-token="label-md">Home</span>
+                </a>
+                <span class="text-on-surface-variant" aria-hidden="true">/</span>
+              </li>
+              <li aria-current="page" class="text-primary">
+                <span class="text-label-md" data-design-text-token="label-md">Contact</span>
+              </li>
+            </ol>
+          </nav>
+
+          <div class="max-w-3xl space-y-gutter-md">
+            <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">GET IN TOUCH</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Let&#39;s Discuss Your Next Opportunity.
+            </h1>
+            <p class="text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Recruiters, IT teams, and professional contacts are welcome to reach out regarding IT support, Linux system administration, server setup, and infrastructure roles.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TWO-COLUMN CONTACT SECTION -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- LEFT COLUMN — CONTACT INFORMATION -->
+            <div class="lg:col-span-5 space-y-gutter-lg">
+              <div class="space-y-gutter-xs">
+                <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">DIRECT CHANNELS</span>
+                <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Contact Information</h2>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Placeholder fields are shown below where direct email, phone, or profile URLs have not yet been supplied.
+                </p>
+              </div>
+
+              <div class="space-y-gutter-sm">
+                <!-- Email -->
+                <div class="p-gutter-md rounded-lg bg-surface-container border border-outline flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="font-label text-label-sm text-on-surface-variant uppercase block" data-design-text-token="label-sm">EMAIL ADDRESS</span>
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">[Email address pending]</p>
+                  </div>
+                </div>
+
+                <!-- Phone -->
+                <div class="p-gutter-md rounded-lg bg-surface-container border border-outline flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="font-label text-label-sm text-on-surface-variant uppercase block" data-design-text-token="label-sm">PHONE</span>
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">[Phone number pending]</p>
+                  </div>
+                </div>
+
+                <!-- Location -->
+                <div class="p-gutter-md rounded-lg bg-surface-container border border-outline flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="font-label text-label-sm text-on-surface-variant uppercase block" data-design-text-token="label-sm">LOCATION</span>
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Dhaka, Bangladesh</p>
+                  </div>
+                </div>
+
+                <!-- LinkedIn -->
+                <div class="p-gutter-md rounded-lg bg-surface-container border border-outline flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded bg-surface border border-outline flex items-center justify-center text-secondary shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">work</span>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="font-label text-label-sm text-on-surface-variant uppercase block" data-design-text-token="label-sm">LINKEDIN</span>
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">[LinkedIn profile URL pending]</p>
+                  </div>
+                </div>
+
+                <!-- GitHub -->
+                <div class="p-gutter-md rounded-lg bg-surface-container border border-outline flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded bg-surface border border-outline flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">code</span>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="font-label text-label-sm text-on-surface-variant uppercase block" data-design-text-token="label-sm">GITHUB</span>
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">[GitHub profile URL pending]</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN — CONTACT FORM -->
+            <div id="contact-form" class="lg:col-span-7 bg-surface-container border border-outline rounded-lg p-gutter-lg lg:p-gutter-xl space-y-gutter-lg">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm pb-gutter-md border-b border-outline">
+                <div>
+                  <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">INQUIRY FORM</span>
+                  <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Send a Message</h2>
+                </div>
+                <span class="px-2.5 py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">UI preview · Backend pending</span>
+              </div>
+
+              <!-- Status Banners (Success / Error) -->
+              <div id="form-success-banner" hidden role="status" class="p-gutter-md rounded bg-surface border border-success flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-success shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                <div class="space-y-1">
+                  <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Validation Passed (UI Preview)</p>
+                  <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                    All required fields are valid. Connect a backend endpoint or email service to deliver messages in production.
+                  </p>
+                </div>
+              </div>
+
+              <div id="form-error-banner" hidden role="alert" class="p-gutter-md rounded bg-surface border border-error flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-error shrink-0 mt-0.5" aria-hidden="true">error</span>
+                <div class="space-y-1">
+                  <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Please check the highlighted fields</p>
+                  <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                    Complete all required fields and provide a valid email address before submitting.
+                  </p>
+                </div>
+              </div>
+
+              <form id="portfolio-contact-form" novalidate class="space-y-gutter-md">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <!-- Full Name -->
+                  <div class="space-y-1.5">
+                    <label for="contact-name" class="block font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                      Full Name <span class="text-primary" aria-hidden="true">*</span>
+                    </label>
+                    <input id="contact-name" name="fullName" type="text" required autocomplete="name" placeholder="Your full name" aria-describedby="error-name" class="w-full rounded bg-surface border border-outline px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40">
+                    <p id="error-name" hidden class="text-body-md text-error" data-design-text-token="body-md">Full name is required.</p>
+                  </div>
+
+                  <!-- Email Address -->
+                  <div class="space-y-1.5">
+                    <label for="contact-email" class="block font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                      Email Address <span class="text-primary" aria-hidden="true">*</span>
+                    </label>
+                    <input id="contact-email" name="email" type="email" required autocomplete="email" placeholder="you@company.com" aria-describedby="error-email" class="w-full rounded bg-surface border border-outline px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40">
+                    <p id="error-email" hidden class="text-body-md text-error" data-design-text-token="body-md">Enter a valid email address.</p>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <!-- Subject -->
+                  <div class="space-y-1.5">
+                    <label for="contact-subject" class="block font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                      Subject <span class="text-primary" aria-hidden="true">*</span>
+                    </label>
+                    <input id="contact-subject" name="subject" type="text" required placeholder="e.g. Junior System Engineer Role" aria-describedby="error-subject" class="w-full rounded bg-surface border border-outline px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40">
+                    <p id="error-subject" hidden class="text-body-md text-error" data-design-text-token="body-md">Subject is required.</p>
+                  </div>
+
+                  <!-- Inquiry Type -->
+                  <div class="space-y-1.5">
+                    <label for="contact-inquiry" class="block font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                      Inquiry Type <span class="text-primary" aria-hidden="true">*</span>
+                    </label>
+                    <select id="contact-inquiry" name="inquiryType" required aria-describedby="error-inquiry" class="w-full rounded bg-surface border border-outline px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40">
+                      <option value>Select inquiry type</option>
+                      <option value="job-opportunity">Job Opportunity</option>
+                      <option value="it-support">IT Support</option>
+                      <option value="infrastructure-project">Infrastructure Project</option>
+                      <option value="professional-collaboration">Professional Collaboration</option>
+                      <option value="other">Other</option>
+                    </select>
+                    <p id="error-inquiry" hidden class="text-body-md text-error" data-design-text-token="body-md">Please select an inquiry type.</p>
+                  </div>
+                </div>
+
+                <!-- Message -->
+                <div class="space-y-1.5">
+                  <label for="contact-message" class="block font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                    Message <span class="text-primary" aria-hidden="true">*</span>
+                  </label>
+                  <textarea id="contact-message" name="message" rows="5" required placeholder="Share details about the role, technical requirements, or collaboration..." aria-describedby="error-message" class="w-full rounded bg-surface border border-outline px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40"></textarea>
+                  <p id="error-message" hidden class="text-body-md text-error" data-design-text-token="body-md">Message is required.</p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">* Required fields · Static UI preview only</span>
+                  <button id="contact-submit-btn" type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-body font-medium transition-colors duration-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-container">
+                    <span id="submit-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+                    <span id="submit-label" class="text-label-lg font-medium" data-design-text-token="label-lg">Send Message</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: PROFESSIONAL INTEREST + LOCATION -->
+      <section class="border-b border-outline bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+            <!-- PROFESSIONAL INTEREST -->
+            <div class="lg:col-span-7 bg-surface border border-outline rounded-lg p-gutter-lg space-y-gutter-md">
+              <div class="space-y-gutter-xs">
+                <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">OPPORTUNITY FOCUS</span>
+                <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Areas of Professional Interest</h2>
+              </div>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Open to entry-level roles, internships, and technical collaborations involving:
+              </p>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="px-gutter-md py-2 rounded-sm bg-surface-container border border-primary/40 font-label text-label-md text-on-surface" data-design-text-token="label-md">Linux System Administration</span>
+                <span class="px-gutter-md py-2 rounded-sm bg-surface-container border border-outline font-label text-label-md text-on-surface" data-design-text-token="label-md">IT Infrastructure</span>
+                <span class="px-gutter-md py-2 rounded-sm bg-surface-container border border-outline font-label text-label-md text-on-surface" data-design-text-token="label-md">Server Management</span>
+                <span class="px-gutter-md py-2 rounded-sm bg-surface-container border border-outline font-label text-label-md text-on-surface" data-design-text-token="label-md">Virtualization</span>
+                <span class="px-gutter-md py-2 rounded-sm bg-surface-container border border-outline font-label text-label-md text-on-surface" data-design-text-token="label-md">Technical Support</span>
+              </div>
+            </div>
+
+            <!-- LOCATION CARD -->
+            <div class="lg:col-span-5 bg-surface border border-outline rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="space-y-gutter-xs">
+                <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">BASE LOCATION</span>
+                <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Dhaka, Bangladesh</h2>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Based in Dhaka, Bangladesh for on-site IT support, infrastructure, and junior system engineering opportunities.
+                </p>
+              </div>
+              <div class="p-gutter-md rounded bg-surface-container border border-outline flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">public</span>
+                  <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Dhaka, Bangladesh (UTC+6)</span>
+                </div>
+                <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">BD</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (Shared Shell) -->
+    <footer data-component-id="footer-default" data-component-type="footer" data-component-variant="default" class="bg-surface-container">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
+
+          <div class="md:col-span-5 space-y-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Atikur Rahman</span>
+            </div>
+            <p class="font-label text-label-md text-primary" data-design-text-token="label-md">IT Support &amp; Junior System Engineer</p>
+            <p class="text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+              Linux System Administration, Networking, Server Setup, Virtualization, and Enterprise Technical Support.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 space-y-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">PAGES</span>
+            <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs text-body-md">
+              <li><a href="#home" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Home</a></li>
+              <li><a href="#about" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">About</a></li>
+              <li><a href="#skills" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Skills</a></li>
+              <li><a href="#experience" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Experience</a></li>
+              <li><a href="#projects" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Projects</a></li>
+              <li><a href="#services" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Services</a></li>
+              <li><a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4 space-y-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">CONTACT &amp; LINKS</span>
+            <p class="text-body-md text-on-surface" data-design-text-token="body-md">Email: [email placeholder]</p>
+            <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Location: Dhaka, Bangladesh</p>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <a href="#github-placeholder" aria-label="GitHub profile placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+              </a>
+              <a href="#linkedin-placeholder" aria-label="LinkedIn profile placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">work</span>
+              </a>
+              <a href="#contact" aria-label="Contact email placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">© 2026 Atikur Rahman. All rights reserved.</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Dhaka, Bangladesh</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const openBtn = document.getElementById('mobile-menu-open');
+      const closeBtn = document.getElementById('mobile-menu-close');
+      const drawer = document.getElementById('mobile-drawer');
+      if (openBtn && closeBtn && drawer) {
+        openBtn.addEventListener('click', () => {
+          if (typeof drawer.showModal === 'function') {
+            drawer.showModal();
+            openBtn.setAttribute('aria-expanded', 'true');
+          }
+        });
+        const closeDrawer = () => {
+          if (drawer.open) drawer.close();
+          openBtn.setAttribute('aria-expanded', 'false');
+        };
+        closeBtn.addEventListener('click', closeDrawer);
+        drawer.addEventListener('click', (e) => { if (e.target === drawer) closeDrawer(); });
+        drawer.querySelectorAll('.mobile-nav-link').forEach((link) => link.addEventListener('click', closeDrawer));
+      }
+
+      const form = document.getElementById('portfolio-contact-form');
+      if (!form) return;
+
+      const fields = [
+        { input: document.getElementById('contact-name'), error: document.getElementById('error-name'), check: (v) => v.trim().length > 0 },
+        { input: document.getElementById('contact-email'), error: document.getElementById('error-email'), check: (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) },
+        { input: document.getElementById('contact-subject'), error: document.getElementById('error-subject'), check: (v) => v.trim().length > 0 },
+        { input: document.getElementById('contact-inquiry'), error: document.getElementById('error-inquiry'), check: (v) => v.trim().length > 0 },
+        { input: document.getElementById('contact-message'), error: document.getElementById('error-message'), check: (v) => v.trim().length > 0 }
+      ];
+
+      const successBanner = document.getElementById('form-success-banner');
+      const errorBanner = document.getElementById('form-error-banner');
+      const submitBtn = document.getElementById('contact-submit-btn');
+      const submitIcon = document.getElementById('submit-icon');
+      const submitLabel = document.getElementById('submit-label');
+
+      const validateField = (f) => {
+        const valid = f.check(f.input.value);
+        f.error.hidden = valid;
+        f.input.setAttribute('aria-invalid', valid ? 'false' : 'true');
+        f.input.classList.toggle('border-error', !valid);
+        f.input.classList.toggle('border-outline', valid);
+        return valid;
+      };
+
+      fields.forEach((f) => {
+        f.input.addEventListener('blur', () => validateField(f));
+        f.input.addEventListener('input', () => {
+          if (f.input.getAttribute('aria-invalid') === 'true') validateField(f);
+        });
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        successBanner.hidden = true;
+        errorBanner.hidden = true;
+
+        let allValid = true;
+        fields.forEach((f) => {
+          if (!validateField(f)) allValid = false;
+        });
+
+        if (!allValid) {
+          errorBanner.hidden = false;
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitIcon.textContent = 'hourglass_top';
+        submitLabel.textContent = 'Validating...';
+
+        setTimeout(() => {
+          submitBtn.disabled = false;
+          submitIcon.textContent = 'send';
+          submitLabel.textContent = 'Send Message';
+          successBanner.hidden = false;
+        }, 450);
+      });
+    })();
+  </script>
+
+
+</body></html>

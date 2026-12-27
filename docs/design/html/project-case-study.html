@@ -1,0 +1,1075 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Case Study — Atikur Rahman — IT Support &amp; Junior System Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#090E17',
+        'elevated-card': '#111C2C',
+        'border-slate': '#1D293B',
+        'electric-cyan': '#16B8C9',
+        'accent-blue': '#3B82F6',
+        'text-primary': '#F8FAFC',
+        'text-secondary': '#94A3B8',
+        'primary': '#16B8C9',
+        'on-primary': '#090E17',
+        'primary-container': '#00363C',
+        'on-primary-container': '#92F1FF',
+        'secondary': '#3B82F6',
+        'on-secondary': '#090E17',
+        'secondary-container': '#002E6A',
+        'on-secondary-container': '#D8E2FF',
+        'surface': '#090E17',
+        'on-surface': '#F8FAFC',
+        'surface-container': '#111C2C',
+        'surface-container-high': '#17253A',
+        'surface-variant': '#111C2C',
+        'on-surface-variant': '#94A3B8',
+        'outline': '#1D293B',
+        'outline-variant': '#263142',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'error': '#EF4444',
+        'on-error': '#410004',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.24px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER (Shared Shell) -->
+    <header data-component-id="navigation-default" data-component-type="navigation" data-component-variant="default" class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm shrink-0">
+          <div class="w-9 h-9 rounded bg-primary-container border border-outline flex items-center justify-center text-primary shrink-0">
+            <span class="font-label text-label-md" data-design-text-token="label-md">AR</span>
+          </div>
+          <div class="min-w-0">
+            <span class="font-title text-title-md text-on-surface tracking-tight block leading-none whitespace-nowrap" data-design-text-token="title-md">ATIKUR RAHMAN</span>
+            <span class="hidden sm:block font-label text-label-sm text-on-surface-variant tracking-wider mt-0.5 whitespace-nowrap" data-design-text-token="label-sm">IT SUPPORT &amp; SYSTEM ENGINEERING</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#experience" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#projects" aria-current="page" class="text-primary font-body font-medium border-b-2 border-primary py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#services" class="text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Services</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-body font-medium transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface whitespace-nowrap">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-controls="mobile-drawer" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION DRAWER (Shared Shell) -->
+    <dialog id="mobile-drawer" data-component-id="drawer-left" data-component-type="drawer" data-component-variant="left" aria-labelledby="mobile-drawer-title" class="m-0 ml-auto h-full max-h-full w-80 max-w-full bg-surface-container text-on-surface border-l border-outline p-0 backdrop:bg-surface/80">
+      <div class="flex flex-col h-full">
+        <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-outline">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+            <h2 id="mobile-drawer-title" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">ATIKUR RAHMAN</h2>
+          </div>
+          <button id="mobile-menu-close" type="button" aria-label="Close navigation" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface border border-outline text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+        <nav class="p-gutter-md space-y-1 flex-1" aria-label="Mobile navigation">
+          <a href="#home" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Home</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">01</span>
+          </a>
+          <a href="#about" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">About</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">02</span>
+          </a>
+          <a href="#skills" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Skills</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">03</span>
+          </a>
+          <a href="#experience" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Experience</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">04</span>
+          </a>
+          <a href="#projects" aria-current="page" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded bg-surface-container-high text-primary border border-outline font-body font-medium">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Projects</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">05</span>
+          </a>
+          <a href="#services" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Services</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">06</span>
+          </a>
+          <a href="#contact" class="mobile-nav-link flex items-center justify-between px-gutter-md py-3 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">07</span>
+          </a>
+        </nav>
+        <footer class="p-gutter-lg border-t border-outline">
+          <a href="#contact" class="mobile-nav-link w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body font-medium hover:bg-on-primary-container">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+        </footer>
+      </div>
+    </dialog>
+
+    <main class="flex-1">
+
+      <!-- TEMPLATE SWITCHER BAR (Switch between the 4 project case studies) -->
+      <div class="bg-surface border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-3 flex flex-wrap items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">CASE STUDY TEMPLATE // SELECT PROJECT</span>
+          <div role="group" aria-label="Select project case study" class="flex flex-wrap items-center gap-gutter-xs">
+            <button type="button" data-project-id="web-server" aria-pressed="true" class="project-switch-btn px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Web Server &amp; WP</span>
+            </button>
+            <button type="button" data-project-id="file-sharing" aria-pressed="false" class="project-switch-btn px-3 py-1.5 rounded-sm bg-surface-container text-on-surface-variant border border-outline hover:border-primary hover:text-on-surface font-label text-label-sm transition-colors duration-state-change">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Samba &amp; NFS</span>
+            </button>
+            <button type="button" data-project-id="virtualization-lab" aria-pressed="false" class="project-switch-btn px-3 py-1.5 rounded-sm bg-surface-container text-on-surface-variant border border-outline hover:border-primary hover:text-on-surface font-label text-label-sm transition-colors duration-state-change">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Virtualization Lab</span>
+            </button>
+            <button type="button" data-project-id="cctv-nvr" aria-pressed="false" class="project-switch-btn px-3 py-1.5 rounded-sm bg-surface-container text-on-surface-variant border border-outline hover:border-primary hover:text-on-surface font-label text-label-sm transition-colors duration-state-change">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">CCTV &amp; NVR Lab</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 1 & 2: BREADCRUMB + PROJECT HEADER -->
+      <section class="border-b border-outline bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-xl">
+
+          <!-- SECTION 1 — BREADCRUMB -->
+          <nav data-component-id="breadcrumb-standard" data-component-type="breadcrumb" data-component-variant="standard" aria-label="Breadcrumb">
+            <ol class="flex flex-wrap items-center gap-gutter-sm font-label">
+              <li class="inline-flex items-center gap-gutter-sm">
+                <a href="#home" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+                  <span class="text-label-md" data-design-text-token="label-md">Home</span>
+                </a>
+                <span class="text-on-surface-variant" aria-hidden="true">/</span>
+              </li>
+              <li class="inline-flex items-center gap-gutter-sm">
+                <a href="#projects" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+                  <span class="text-label-md" data-design-text-token="label-md">Projects</span>
+                </a>
+                <span class="text-on-surface-variant" aria-hidden="true">/</span>
+              </li>
+              <li aria-current="page" class="text-primary">
+                <span id="breadcrumb-project-name" class="text-label-md" data-design-text-token="label-md">Linux Web Server &amp; WordPress Hosting</span>
+              </li>
+            </ol>
+          </nav>
+
+          <!-- SECTION 2 — PROJECT HEADER -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 space-y-gutter-md">
+              <span id="project-category" class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">LINUX &amp; SERVERS</span>
+              <h1 id="project-title" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Linux Web Server &amp; WordPress Hosting
+              </h1>
+              <p id="project-summary" class="text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Configured a Linux server environment to host WordPress websites using Nginx/Apache, PHP, and MariaDB/MySQL, including virtual hosts, database permissions, and UFW firewall rules.
+              </p>
+              <div id="project-badges" class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Ubuntu / Debian</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Nginx / Apache</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">PHP</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">MariaDB / MySQL</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">WordPress</span>
+                <span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">UFW Firewall</span>
+              </div>
+            </div>
+
+            <!-- Infrastructure Illustration & Screenshot Placeholder -->
+            <div class="lg:col-span-5">
+              <div class="aspect-video bg-surface border border-outline rounded-lg p-gutter-lg flex flex-col justify-between">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span id="visual-code" class="font-label text-label-sm text-primary" data-design-text-token="label-sm">LAB_01 // WEB_STACK</span>
+                  <span class="px-2 py-0.5 rounded-sm bg-surface-container border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Screenshot placeholder</span>
+                </div>
+                <div id="visual-nodes" class="grid grid-cols-3 gap-gutter-sm items-center my-auto py-gutter-md">
+                  <div class="p-3 rounded bg-surface-container border border-outline text-center">
+                    <span class="material-symbols-outlined text-[22px] text-primary block mb-1" aria-hidden="true">public</span>
+                    <span class="font-label text-label-sm text-on-surface block" data-design-text-token="label-sm">Nginx / Apache</span>
+                  </div>
+                  <div class="p-3 rounded bg-surface-container border border-primary text-center">
+                    <span class="material-symbols-outlined text-[22px] text-primary block mb-1" aria-hidden="true">article</span>
+                    <span class="font-label text-label-sm text-on-surface block" data-design-text-token="label-sm">WordPress + PHP</span>
+                  </div>
+                  <div class="p-3 rounded bg-surface-container border border-outline text-center">
+                    <span class="material-symbols-outlined text-[22px] text-secondary block mb-1" aria-hidden="true">database</span>
+                    <span class="font-label text-label-sm text-on-surface block" data-design-text-token="label-sm">MariaDB / MySQL</span>
+                  </div>
+                </div>
+                <div class="font-label text-label-sm text-on-surface-variant flex items-center justify-between gap-gutter-sm">
+                  <span id="visual-meta-left" data-design-text-token="label-sm">HOST: ubuntu-web-01</span>
+                  <span id="visual-meta-right" data-design-text-token="label-sm">PORTS: 80 / 443</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 3 & 4: PROJECT OVERVIEW + OBJECTIVES -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+            <!-- SECTION 3 — PROJECT OVERVIEW -->
+            <div class="lg:col-span-7 space-y-gutter-md">
+              <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">PROJECT OVERVIEW</span>
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Purpose &amp; Background</h2>
+              <p id="project-overview" class="text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                This lab focused on setting up a complete Linux web hosting stack from a base server installation to a functioning WordPress site. The goal was to practice web server configuration, PHP runtime integration, relational database administration, and host-level firewall management in a controlled environment.
+              </p>
+            </div>
+
+            <!-- SECTION 4 — OBJECTIVES -->
+            <div class="lg:col-span-5 bg-surface-container border border-outline rounded-lg p-gutter-lg space-y-gutter-md">
+              <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">OBJECTIVES</span>
+              <ul id="project-objectives" class="space-y-gutter-sm">
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="text-body-md text-on-surface" data-design-text-token="body-md">Provision a Linux web server with Nginx or Apache and PHP support.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="text-body-md text-on-surface" data-design-text-token="body-md">Create an isolated MariaDB/MySQL database and dedicated user for WordPress.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="text-body-md text-on-surface" data-design-text-token="body-md">Configure virtual hosts, directory permissions, and UFW firewall rules.</span>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: TECHNOLOGIES USED -->
+      <section class="border-b border-outline bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-lg">
+          <div class="space-y-gutter-xs">
+            <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">STACK &amp; TOOLING</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Technologies Used</h2>
+          </div>
+
+          <div id="project-tech-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+            <div class="p-gutter-md rounded bg-surface border border-outline flex items-center gap-gutter-md h-full">
+              <div class="w-10 h-10 rounded bg-surface-container border border-outline flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">terminal</span>
+              </div>
+              <div>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Ubuntu / Debian Linux</p>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Base server operating system</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded bg-surface border border-outline flex items-center gap-gutter-md h-full">
+              <div class="w-10 h-10 rounded bg-surface-container border border-outline flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">public</span>
+              </div>
+              <div>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Nginx / Apache</p>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">HTTP web server &amp; virtual hosts</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded bg-surface border border-outline flex items-center gap-gutter-md h-full">
+              <div class="w-10 h-10 rounded bg-surface-container border border-outline flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">code</span>
+              </div>
+              <div>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">PHP</p>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Server-side runtime &amp; extensions</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded bg-surface border border-outline flex items-center gap-gutter-md h-full">
+              <div class="w-10 h-10 rounded bg-surface-container border border-outline flex items-center justify-center text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">database</span>
+              </div>
+              <div>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">MariaDB / MySQL</p>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">WordPress relational database</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded bg-surface border border-outline flex items-center gap-gutter-md h-full">
+              <div class="w-10 h-10 rounded bg-surface-container border border-outline flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">article</span>
+              </div>
+              <div>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">WordPress</p>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Content management platform</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded bg-surface border border-outline flex items-center gap-gutter-md h-full">
+              <div class="w-10 h-10 rounded bg-surface-container border border-outline flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">security</span>
+              </div>
+              <div>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">UFW Firewall</p>
+                <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Port &amp; access control rules</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6 & 7: MY CONTRIBUTION + IMPLEMENTATION WORKFLOW -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+            <!-- SECTION 6 — MY CONTRIBUTION -->
+            <div class="lg:col-span-5 space-y-gutter-md">
+              <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">MY CONTRIBUTION</span>
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Hands-On Responsibilities</h2>
+              <ul id="project-contribution" class="space-y-gutter-sm">
+                <li class="p-gutter-md rounded bg-surface-container border border-outline flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">build</span>
+                  <span class="text-body-md text-on-surface" data-design-text-token="body-md">Installed and configured the web server, PHP modules, and MariaDB/MySQL service.</span>
+                </li>
+                <li class="p-gutter-md rounded bg-surface-container border border-outline flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">folder_managed</span>
+                  <span class="text-body-md text-on-surface" data-design-text-token="body-md">Set up virtual host configuration files and web root ownership/permissions.</span>
+                </li>
+                <li class="p-gutter-md rounded bg-surface-container border border-outline flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">shield</span>
+                  <span class="text-body-md text-on-surface" data-design-text-token="body-md">Applied UFW firewall policies to allow required HTTP/HTTPS and SSH traffic.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- SECTION 7 — IMPLEMENTATION -->
+            <div class="lg:col-span-7 space-y-gutter-md">
+              <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">IMPLEMENTATION</span>
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Technical Workflow</h2>
+              <ol id="project-workflow" class="space-y-gutter-sm">
+                <li class="p-gutter-md rounded bg-surface-container border border-outline flex items-start gap-gutter-md">
+                  <span class="px-2 py-0.5 rounded-sm bg-surface border border-outline font-label text-label-sm text-primary shrink-0" data-design-text-token="label-sm">STEP 1</span>
+                  <div class="space-y-1">
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Base System &amp; Web Stack Installation</p>
+                    <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Updated system packages and installed Nginx/Apache, PHP-FPM/modules, and MariaDB/MySQL.</p>
+                  </div>
+                </li>
+                <li class="p-gutter-md rounded bg-surface-container border border-outline flex items-start gap-gutter-md">
+                  <span class="px-2 py-0.5 rounded-sm bg-surface border border-outline font-label text-label-sm text-primary shrink-0" data-design-text-token="label-sm">STEP 2</span>
+                  <div class="space-y-1">
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Database &amp; User Provisioning</p>
+                    <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Created a dedicated WordPress database and granted least-privilege access to a local service user.</p>
+                  </div>
+                </li>
+                <li class="p-gutter-md rounded bg-surface-container border border-outline flex items-start gap-gutter-md">
+                  <span class="px-2 py-0.5 rounded-sm bg-surface border border-outline font-label text-label-sm text-primary shrink-0" data-design-text-token="label-sm">STEP 3</span>
+                  <div class="space-y-1">
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Virtual Host &amp; WordPress Deployment</p>
+                    <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Configured virtual host server blocks, file permissions, and completed wp-config setup.</p>
+                  </div>
+                </li>
+                <li class="p-gutter-md rounded bg-surface-container border border-outline flex items-start gap-gutter-md">
+                  <span class="px-2 py-0.5 rounded-sm bg-surface border border-outline font-label text-label-sm text-primary shrink-0" data-design-text-token="label-sm">STEP 4</span>
+                  <div class="space-y-1">
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Firewall &amp; Service Verification</p>
+                    <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Enabled UFW rules for web traffic and verified service health with systemctl.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: KEY FEATURES -->
+      <section class="border-b border-outline bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-lg">
+          <div class="space-y-gutter-xs">
+            <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">CAPABILITIES</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Key Features</h2>
+          </div>
+
+          <div id="project-features" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+              <span class="material-symbols-outlined text-[22px] text-primary block" aria-hidden="true">dns</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Virtual Host Routing</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Clean site configuration supporting domain-based HTTP serving.</p>
+            </div>
+            <div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+              <span class="material-symbols-outlined text-[22px] text-primary block" aria-hidden="true">database</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Isolated Database</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Dedicated MariaDB/MySQL schema and scoped user credentials.</p>
+            </div>
+            <div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+              <span class="material-symbols-outlined text-[22px] text-primary block" aria-hidden="true">lock</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">File Permissions</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Proper web-root ownership and directory permission boundaries.</p>
+            </div>
+            <div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+              <span class="material-symbols-outlined text-[22px] text-primary block" aria-hidden="true">security</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">UFW Port Filtering</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Host firewall restricted to essential web and SSH ports.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 9: PROJECT GALLERY (Clean Image Viewer Layout with Labeled Placeholders) -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div class="space-y-gutter-xs">
+              <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">SCREENSHOT GALLERY</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Project Gallery</h2>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Labeled placeholders · Actual screenshots pending</span>
+          </div>
+
+          <!-- Clean Image Viewer -->
+          <div class="bg-surface-container border border-outline rounded-lg overflow-hidden">
+            <div class="aspect-video bg-surface border-b border-outline p-gutter-xl flex flex-col items-center justify-center text-center space-y-gutter-sm">
+              <span class="material-symbols-outlined text-[40px] text-primary" aria-hidden="true">image</span>
+              <p id="gallery-active-title" class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Virtual Host &amp; Web Server Configuration Placeholder</p>
+              <p id="gallery-active-caption" class="text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+                Placeholder for server configuration and virtual host verification screenshot.
+              </p>
+              <span class="px-3 py-1 rounded-sm bg-surface-container border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Screenshot placeholder</span>
+            </div>
+
+            <div id="gallery-thumbs" class="p-gutter-md grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <button type="button" data-gallery-idx="0" aria-pressed="true" class="gallery-thumb-btn p-gutter-md rounded bg-surface border border-primary text-left transition-colors duration-state-change">
+                <span class="font-label text-label-sm text-primary block mb-1" data-design-text-token="label-sm">VIEW 01</span>
+                <span class="font-title text-title-md text-on-surface block" data-design-text-token="title-md">Web Server &amp; Virtual Host</span>
+              </button>
+              <button type="button" data-gallery-idx="1" aria-pressed="false" class="gallery-thumb-btn p-gutter-md rounded bg-surface border border-outline hover:border-primary text-left transition-colors duration-state-change">
+                <span class="font-label text-label-sm text-on-surface-variant block mb-1" data-design-text-token="label-sm">VIEW 02</span>
+                <span class="font-title text-title-md text-on-surface block" data-design-text-token="title-md">MariaDB &amp; WordPress Setup</span>
+              </button>
+              <button type="button" data-gallery-idx="2" aria-pressed="false" class="gallery-thumb-btn p-gutter-md rounded bg-surface border border-outline hover:border-primary text-left transition-colors duration-state-change">
+                <span class="font-label text-label-sm text-on-surface-variant block mb-1" data-design-text-token="label-sm">VIEW 03</span>
+                <span class="font-title text-title-md text-on-surface block" data-design-text-token="title-md">UFW Firewall Status</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: PROJECT LEARNINGS -->
+      <section class="border-b border-outline bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md space-y-gutter-lg">
+          <div class="space-y-gutter-xs">
+            <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">TAKEAWAYS</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Project Learnings</h2>
+          </div>
+
+          <div id="project-learnings" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">SERVICE INTEGRATION</span>
+              <p class="text-body-md text-on-surface" data-design-text-token="body-md">Understanding how Nginx/Apache, PHP, and MariaDB/MySQL interact as a unified Linux web stack.</p>
+            </div>
+            <div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">ACCESS &amp; PERMISSIONS</span>
+              <p class="text-body-md text-on-surface" data-design-text-token="body-md">Managing Linux file ownership alongside database user privileges to avoid runtime permission errors.</p>
+            </div>
+            <div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">FIREWALL HYGIENE</span>
+              <p class="text-body-md text-on-surface" data-design-text-token="body-md">Applying UFW rules to expose only required HTTP/HTTPS and administrative ports.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 11: PROJECT NAVIGATION (Previous / Back to Projects / Next) -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-center">
+            <button id="nav-prev-project" type="button" class="p-gutter-md rounded-lg bg-surface-container border border-outline hover:border-primary text-left flex items-center gap-gutter-md transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-[20px] text-primary shrink-0" aria-hidden="true">arrow_back</span>
+              <div class="min-w-0">
+                <span class="font-label text-label-sm text-on-surface-variant block" data-design-text-token="label-sm">PREVIOUS PROJECT</span>
+                <span id="prev-project-title" class="font-title text-title-md text-on-surface block" data-design-text-token="title-md">CCTV &amp; NVR Lab</span>
+              </div>
+            </button>
+
+            <div class="flex justify-center">
+              <a href="#projects" data-component-id="button-outline" data-component-type="button" data-component-variant="outline" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-surface-container border border-outline text-on-surface hover:border-primary hover:text-primary font-body font-medium transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+                <span class="text-label-lg font-medium" data-design-text-token="label-lg">Back to Projects</span>
+              </a>
+            </div>
+
+            <button id="nav-next-project" type="button" class="p-gutter-md rounded-lg bg-surface-container border border-outline hover:border-primary text-right flex items-center justify-end gap-gutter-md transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="min-w-0">
+                <span class="font-label text-label-sm text-on-surface-variant block" data-design-text-token="label-sm">NEXT PROJECT</span>
+                <span id="next-project-title" class="font-title text-title-md text-on-surface block" data-design-text-token="title-md">Samba &amp; NFS File Sharing</span>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-primary shrink-0" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 12: CTA -->
+      <section class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-md">
+          <div class="bg-surface-container border border-outline rounded-lg p-gutter-xl lg:p-section-sm flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+            <div class="space-y-gutter-sm max-w-2xl">
+              <span class="block font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">GET IN TOUCH</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                Interested in similar IT infrastructure work?
+              </h2>
+            </div>
+            <div class="shrink-0">
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-body font-medium transition-colors duration-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+                <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (Shared Shell) -->
+    <footer data-component-id="footer-default" data-component-type="footer" data-component-variant="default" class="bg-surface-container">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
+
+          <div class="md:col-span-5 space-y-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Atikur Rahman</span>
+            </div>
+            <p class="font-label text-label-md text-primary" data-design-text-token="label-md">IT Support &amp; Junior System Engineer</p>
+            <p class="text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+              Linux System Administration, Networking, Server Setup, Virtualization, and Enterprise Technical Support.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 space-y-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">PAGES</span>
+            <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs text-body-md">
+              <li><a href="#home" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Home</a></li>
+              <li><a href="#about" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">About</a></li>
+              <li><a href="#skills" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Skills</a></li>
+              <li><a href="#experience" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Experience</a></li>
+              <li><a href="#projects" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Projects</a></li>
+              <li><a href="#services" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Services</a></li>
+              <li><a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="body-md">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4 space-y-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">CONTACT &amp; LINKS</span>
+            <p class="text-body-md text-on-surface" data-design-text-token="body-md">Email: [email placeholder]</p>
+            <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Location: Dhaka, Bangladesh</p>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <a href="#github-placeholder" aria-label="GitHub profile placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+              </a>
+              <a href="#linkedin-placeholder" aria-label="LinkedIn profile placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">work</span>
+              </a>
+              <a href="#contact" aria-label="Contact email placeholder" class="w-9 h-9 rounded bg-surface border border-outline flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">© 2026 Atikur Rahman. All rights reserved.</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Dhaka, Bangladesh</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const openBtn = document.getElementById('mobile-menu-open');
+      const closeBtn = document.getElementById('mobile-menu-close');
+      const drawer = document.getElementById('mobile-drawer');
+      if (openBtn && closeBtn && drawer) {
+        openBtn.addEventListener('click', () => {
+          if (typeof drawer.showModal === 'function') {
+            drawer.showModal();
+            openBtn.setAttribute('aria-expanded', 'true');
+          }
+        });
+        const closeDrawer = () => {
+          if (drawer.open) drawer.close();
+          openBtn.setAttribute('aria-expanded', 'false');
+        };
+        closeBtn.addEventListener('click', closeDrawer);
+        drawer.addEventListener('click', (e) => { if (e.target === drawer) closeDrawer(); });
+        drawer.querySelectorAll('.mobile-nav-link').forEach((link) => link.addEventListener('click', closeDrawer));
+      }
+
+      const PROJECTS = [
+        {
+          id: 'web-server',
+          category: 'LINUX & SERVERS',
+          title: 'Linux Web Server & WordPress Hosting',
+          summary: 'Configured a Linux server environment to host WordPress websites using Nginx/Apache, PHP, and MariaDB/MySQL, including virtual hosts, database permissions, and UFW firewall rules.',
+          badges: ['Ubuntu / Debian', 'Nginx / Apache', 'PHP', 'MariaDB / MySQL', 'WordPress', 'UFW Firewall'],
+          visualCode: 'LAB_01 // WEB_STACK',
+          visualNodes: [
+            { icon: 'public', label: 'Nginx / Apache', accent: false },
+            { icon: 'article', label: 'WordPress + PHP', accent: true },
+            { icon: 'database', label: 'MariaDB / MySQL', accent: false }
+          ],
+          metaLeft: 'HOST: ubuntu-web-01',
+          metaRight: 'PORTS: 80 / 443',
+          overview: 'This lab focused on setting up a complete Linux web hosting stack from a base server installation to a functioning WordPress site. The goal was to practice web server configuration, PHP runtime integration, relational database administration, and host-level firewall management in a controlled environment.',
+          objectives: [
+            'Provision a Linux web server with Nginx or Apache and PHP support.',
+            'Create an isolated MariaDB/MySQL database and dedicated user for WordPress.',
+            'Configure virtual hosts, directory permissions, and UFW firewall rules.'
+          ],
+          technologies: [
+            { icon: 'terminal', name: 'Ubuntu / Debian Linux', role: 'Base server operating system' },
+            { icon: 'public', name: 'Nginx / Apache', role: 'HTTP web server & virtual hosts' },
+            { icon: 'code', name: 'PHP', role: 'Server-side runtime & extensions' },
+            { icon: 'database', name: 'MariaDB / MySQL', role: 'WordPress relational database' },
+            { icon: 'article', name: 'WordPress', role: 'Content management platform' },
+            { icon: 'security', name: 'UFW Firewall', role: 'Port & access control rules' }
+          ],
+          contribution: [
+            { icon: 'build', text: 'Installed and configured the web server, PHP modules, and MariaDB/MySQL service.' },
+            { icon: 'folder_managed', text: 'Set up virtual host configuration files and web root ownership/permissions.' },
+            { icon: 'shield', text: 'Applied UFW firewall policies to allow required HTTP/HTTPS and SSH traffic.' }
+          ],
+          workflow: [
+            { title: 'Base System & Web Stack Installation', desc: 'Updated system packages and installed Nginx/Apache, PHP-FPM/modules, and MariaDB/MySQL.' },
+            { title: 'Database & User Provisioning', desc: 'Created a dedicated WordPress database and granted least-privilege access to a local service user.' },
+            { title: 'Virtual Host & WordPress Deployment', desc: 'Configured virtual host server blocks, file permissions, and completed wp-config setup.' },
+            { title: 'Firewall & Service Verification', desc: 'Enabled UFW rules for web traffic and verified service health with systemctl.' }
+          ],
+          features: [
+            { icon: 'dns', title: 'Virtual Host Routing', desc: 'Clean site configuration supporting domain-based HTTP serving.' },
+            { icon: 'database', title: 'Isolated Database', desc: 'Dedicated MariaDB/MySQL schema and scoped user credentials.' },
+            { icon: 'lock', title: 'File Permissions', desc: 'Proper web-root ownership and directory permission boundaries.' },
+            { icon: 'security', title: 'UFW Port Filtering', desc: 'Host firewall restricted to essential web and SSH ports.' }
+          ],
+          gallery: [
+            { title: 'Virtual Host & Web Server Configuration Placeholder', caption: 'Placeholder for server configuration and virtual host verification screenshot.', thumb: 'Web Server & Virtual Host' },
+            { title: 'MariaDB & WordPress Setup Placeholder', caption: 'Placeholder for database provisioning and WordPress installation screenshot.', thumb: 'MariaDB & WordPress Setup' },
+            { title: 'UFW Firewall Status Placeholder', caption: 'Placeholder for UFW firewall rules and active service status screenshot.', thumb: 'UFW Firewall Status' }
+          ],
+          learnings: [
+            { label: 'SERVICE INTEGRATION', text: 'Understanding how Nginx/Apache, PHP, and MariaDB/MySQL interact as a unified Linux web stack.' },
+            { label: 'ACCESS & PERMISSIONS', text: 'Managing Linux file ownership alongside database user privileges to avoid runtime permission errors.' },
+            { label: 'FIREWALL HYGIENE', text: 'Applying UFW rules to expose only required HTTP/HTTPS and administrative ports.' }
+          ]
+        },
+        {
+          id: 'file-sharing',
+          category: 'LINUX & SERVERS // NETWORKING',
+          title: 'Samba & NFS File Sharing',
+          summary: 'Built centralized network file sharing on Linux for mixed Windows and Linux clients using Samba (SMB) shares, NFS exports, and user/group directory permissions.',
+          badges: ['Samba (SMB)', 'NFSv4', 'Linux Permissions', 'systemd'],
+          visualCode: 'LAB_02 // FILE_SERVICES',
+          visualNodes: [
+            { icon: 'laptop_windows', label: 'Windows (SMB)', accent: false },
+            { icon: 'folder_shared', label: 'Samba / NFS', accent: true },
+            { icon: 'terminal', label: 'Linux (NFSv4)', accent: false }
+          ],
+          metaLeft: 'PROTOCOLS: SMB / NFS',
+          metaRight: 'ACCESS: Group ACLs',
+          overview: 'This lab demonstrated centralized network storage on a Linux server supporting both Windows and Linux client workstations. It focused on configuring Samba (SMB) and NFS exports with consistent directory ownership and group-based access control.',
+          objectives: [
+            'Deploy a Linux file server supporting both SMB and NFS protocols.',
+            'Enforce user and group-based directory permissions across shared folders.',
+            'Verify persistent client mounting and read/write access on Windows and Linux.'
+          ],
+          technologies: [
+            { icon: 'folder_shared', name: 'Samba (SMB)', role: 'Cross-platform Windows file sharing' },
+            { icon: 'storage', name: 'NFSv4', role: 'Native Linux network file exports' },
+            { icon: 'manage_accounts', name: 'Linux Permissions', role: 'User/group ACLs and ownership' },
+            { icon: 'settings_applications', name: 'systemd', role: 'Service management and persistence' }
+          ],
+          contribution: [
+            { icon: 'folder_shared', text: 'Configured smb.conf share definitions and /etc/exports for NFS clients.' },
+            { icon: 'group', text: 'Created shared Linux groups, Samba user accounts, and directory permissions.' },
+            { icon: 'check_circle', text: 'Tested client connectivity and mount persistence across reboots.' }
+          ],
+          workflow: [
+            { title: 'Storage Directory & Group Setup', desc: 'Created shared directory paths and assigned group ownership and SGID permissions.' },
+            { title: 'Samba Share Configuration', desc: 'Installed Samba, defined share blocks in smb.conf, and added Samba user credentials.' },
+            { title: 'NFS Export Configuration', desc: 'Configured /etc/exports with subnet access rules and exported directories.' },
+            { title: 'Client Mount Verification', desc: 'Tested SMB access from Windows and NFS mounts from Linux clients.' }
+          ],
+          features: [
+            { icon: 'laptop_windows', title: 'Cross-Platform Shares', desc: 'Seamless file access for both Windows and Linux workstations.' },
+            { icon: 'group', title: 'Group-Based ACLs', desc: 'Controlled read/write access mapped to Linux user groups.' },
+            { icon: 'sync', title: 'Persistent Exports', desc: 'Services managed via systemd for automatic startup.' },
+            { icon: 'verified_user', title: 'Isolated Access', desc: 'Subnet-restricted NFS exports and authenticated SMB shares.' }
+          ],
+          gallery: [
+            { title: 'Samba smb.conf Configuration Placeholder', caption: 'Placeholder for Samba share definition and testparm verification screenshot.', thumb: 'Samba Configuration' },
+            { title: 'NFS Exports & Client Mount Placeholder', caption: 'Placeholder for /etc/exports and Linux client mount verification screenshot.', thumb: 'NFS Exports & Mount' },
+            { title: 'Windows Network Share Access Placeholder', caption: 'Placeholder for Windows SMB share mapping and permission test screenshot.', thumb: 'Windows SMB Access' }
+          ],
+          learnings: [
+            { label: 'PROTOCOL SELECTION', text: 'Knowing when to use Samba (SMB) for Windows clients versus NFS for Linux-to-Linux sharing.' },
+            { label: 'PERMISSION ALIGNMENT', text: 'Aligning filesystem chmod/chown permissions with Samba and NFS export rules.' },
+            { label: 'TROUBLESHOOTING', text: 'Diagnosing mount, firewall, and authentication issues using service logs.' }
+          ]
+        },
+        {
+          id: 'virtualization-lab',
+          category: 'VIRTUALIZATION & NETWORKING',
+          title: 'Virtualization & Networking Lab',
+          summary: 'Designed a virtualized lab environment to deploy KVM virtual machines and LXC containers across segmented subnets with internal DNS, DHCP, and snapshot backups.',
+          badges: ['Proxmox VE', 'KVM / LXC', 'VLANs', 'DNS / DHCP'],
+          visualCode: 'LAB_03 // VIRTUAL_TOPOLOGY',
+          visualNodes: [
+            { icon: 'deployed_code', label: 'Proxmox VE', accent: true },
+            { icon: 'lan', label: 'VLAN Bridges', accent: false },
+            { icon: 'dns', label: 'KVM & LXC VMs', accent: false }
+          ],
+          metaLeft: 'SUBNETS: Isolated VLANs',
+          metaRight: 'SERVICES: DNS / DHCP',
+          overview: 'This lab simulated a multi-guest infrastructure environment using virtualization and virtual networking. The objective was to practice provisioning virtual machines and containers, segmenting traffic across virtual bridges, and managing core network services.',
+          objectives: [
+            'Deploy KVM virtual machines and lightweight LXC containers on a hypervisor host.',
+            'Segment guest workloads across isolated virtual network bridges and VLANs.',
+            'Configure internal DNS/DHCP services and practice VM snapshot backups.'
+          ],
+          technologies: [
+            { icon: 'deployed_code', name: 'Proxmox VE', role: 'Type-1 hypervisor management' },
+            { icon: 'memory', name: 'KVM / LXC', role: 'Full VMs and Linux containers' },
+            { icon: 'lan', name: 'VLANs & Bridges', role: 'Virtual network segmentation' },
+            { icon: 'dns', name: 'DNS / DHCP', role: 'Internal name resolution & IP assignment' }
+          ],
+          contribution: [
+            { icon: 'deployed_code', text: 'Provisioned KVM virtual machines and LXC containers with allocated CPU/RAM/storage.' },
+            { icon: 'lan', text: 'Configured virtual network bridges and subnet isolation for lab guests.' },
+            { icon: 'backup', text: 'Created and tested VM snapshots before configuration changes.' }
+          ],
+          workflow: [
+            { title: 'Hypervisor & Storage Setup', desc: 'Prepared host storage pools and ISO/container templates for guest deployment.' },
+            { title: 'Virtual Bridge & VLAN Configuration', desc: 'Set up Linux bridges and VLAN tagging for segmented lab networks.' },
+            { title: 'VM & Container Provisioning', desc: 'Deployed Linux guests and configured internal DNS and DHCP addressing.' },
+            { title: 'Snapshot & Connectivity Testing', desc: 'Verified inter-VM routing and tested snapshot creation and rollback.' }
+          ],
+          features: [
+            { icon: 'deployed_code', title: 'KVM & LXC Guests', desc: 'Mixed virtual machines and containers for efficient resource use.' },
+            { icon: 'lan', title: 'Network Segmentation', desc: 'Isolated subnets using virtual bridges and VLANs.' },
+            { icon: 'dns', title: 'Core Lab Services', desc: 'Internal DNS and DHCP for predictable host addressing.' },
+            { icon: 'history', title: 'Snapshot Recovery', desc: 'Point-in-time snapshots for safe lab experimentation.' }
+          ],
+          gallery: [
+            { title: 'Hypervisor Resource & Guest Overview Placeholder', caption: 'Placeholder for Proxmox VE node summary and running VM/LXC list screenshot.', thumb: 'Hypervisor Overview' },
+            { title: 'Virtual Bridge & VLAN Topology Placeholder', caption: 'Placeholder for network bridge and VLAN configuration screenshot.', thumb: 'Virtual Networking' },
+            { title: 'VM Snapshot & Console Placeholder', caption: 'Placeholder for guest console and snapshot backup verification screenshot.', thumb: 'Snapshots & Console' }
+          ],
+          learnings: [
+            { label: 'WORKLOAD ISOLATION', text: 'Separating services into dedicated VMs and containers with controlled network paths.' },
+            { label: 'VIRTUAL NETWORKING', text: 'Understanding how Linux bridges and VLANs connect virtual guests to physical or isolated subnets.' },
+            { label: 'SAFE CHANGE WORKFLOW', text: 'Using snapshots before system updates or configuration changes to enable quick recovery.' }
+          ]
+        },
+        {
+          id: 'cctv-nvr',
+          category: 'IT INFRASTRUCTURE',
+          title: 'CCTV & NVR Lab',
+          summary: 'Set up IP surveillance cameras connected over a PoE switch to a Network Video Recorder (NVR), configuring static IP addressing, recording schedules, and local monitoring.',
+          badges: ['CCTV / IP Cameras', 'NVR Configuration', 'PoE Switching', 'Static IP'],
+          visualCode: 'LAB_04 // SURVEILLANCE',
+          visualNodes: [
+            { icon: 'videocam', label: 'IP Cameras', accent: false },
+            { icon: 'router', label: 'PoE Switch', accent: true },
+            { icon: 'storage', label: 'NVR Storage', accent: false }
+          ],
+          metaLeft: 'LINK: PoE Ethernet',
+          metaRight: 'STREAM: RTSP / LAN',
+          overview: 'This infrastructure lab focused on physical and network setup for an IP surveillance system. It covered powering IP cameras via Power over Ethernet (PoE), assigning static IP addresses, pairing streams with an NVR, and verifying storage recording.',
+          objectives: [
+            'Connect IP cameras to a PoE switch and NVR on a dedicated local network.',
+            'Assign static IP addresses to cameras and the NVR for reliable stream discovery.',
+            'Configure recording schedules, storage retention, and local monitoring.'
+          ],
+          technologies: [
+            { icon: 'videocam', name: 'IP Cameras', role: 'Networked surveillance endpoints' },
+            { icon: 'router', name: 'PoE Switch', role: 'Ethernet data & power delivery' },
+            { icon: 'storage', name: 'NVR Configuration', role: 'Video recording & channel management' },
+            { icon: 'lan', name: 'Static IP Addressing', role: 'Predictable LAN device addressing' }
+          ],
+          contribution: [
+            { icon: 'cable', text: 'Connected IP cameras, PoE switch, and NVR over structured Ethernet cabling.' },
+            { icon: 'settings_ethernet', text: 'Assigned static IP addresses and subnet settings to each camera channel.' },
+            { icon: 'video_settings', text: 'Configured NVR recording schedules and verified live and playback feeds.' }
+          ],
+          workflow: [
+            { title: 'Physical PoE & Cabling Setup', desc: 'Connected IP cameras to PoE switch ports and linked the switch to the NVR.' },
+            { title: 'Static IP Assignment', desc: 'Assigned non-conflicting static IPs within the surveillance subnet.' },
+            { title: 'NVR Channel & Storage Setup', desc: 'Added camera streams to the NVR, initialized storage, and set recording schedules.' },
+            { title: 'Live View & Playback Check', desc: 'Verified continuous and motion-based recording playback on the local monitor.' }
+          ],
+          features: [
+            { icon: 'bolt', title: 'PoE Power Delivery', desc: 'Single-cable power and data delivery from the PoE switch to cameras.' },
+            { icon: 'lan', title: 'Static LAN Addressing', desc: 'Fixed IP assignments preventing stream drops after reboots.' },
+            { icon: 'schedule', title: 'Recording Schedules', desc: 'Configured storage retention and continuous/event recording modes.' },
+            { icon: 'monitor', title: 'Local Monitoring', desc: 'Multi-channel live view and playback verification.' }
+          ],
+          gallery: [
+            { title: 'PoE Switch & Cabling Topology Placeholder', caption: 'Placeholder for PoE switch port status and camera link diagram.', thumb: 'PoE Switch & Links' },
+            { title: 'NVR Channel & Static IP List Placeholder', caption: 'Placeholder for NVR camera channel registration and IP table screenshot.', thumb: 'NVR Channel Setup' },
+            { title: 'Recording Schedule & Playback Placeholder', caption: 'Placeholder for NVR recording schedule and playback verification screenshot.', thumb: 'Playback & Schedule' }
+          ],
+          learnings: [
+            { label: 'PHYSICAL-TO-NETWORK LAYER', text: 'Troubleshooting both PoE power/cabling links and IP/subnet configuration in hardware setups.' },
+            { label: 'ADDRESS STABILITY', text: 'Why static IP addressing is essential for NVR-to-camera stream reliability.' },
+            { label: 'STORAGE PLANNING', text: 'Balancing recording schedules and retention settings against available NVR disk capacity.' }
+          ]
+        }
+      ];
+
+      let currentIndex = 0;
+      let activeGalleryIdx = 0;
+
+      const switchBtns = document.querySelectorAll('.project-switch-btn');
+      const prevBtn = document.getElementById('nav-prev-project');
+      const nextBtn = document.getElementById('nav-next-project');
+
+      function renderGallery(project, idx) {
+        activeGalleryIdx = idx;
+        const item = project.gallery[idx] || project.gallery[0];
+        document.getElementById('gallery-active-title').textContent = item.title;
+        document.getElementById('gallery-active-caption').textContent = item.caption;
+        document.querySelectorAll('.gallery-thumb-btn').forEach((btn, i) => {
+          const active = i === idx;
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          btn.className = active
+            ? 'gallery-thumb-btn p-gutter-md rounded bg-surface border border-primary text-left transition-colors duration-state-change'
+            : 'gallery-thumb-btn p-gutter-md rounded bg-surface border border-outline hover:border-primary text-left transition-colors duration-state-change';
+          const numSpan = btn.querySelector('span:first-child');
+          if (numSpan) {
+            numSpan.className = active
+              ? 'font-label text-label-sm text-primary block mb-1'
+              : 'font-label text-label-sm text-on-surface-variant block mb-1';
+          }
+        });
+      }
+
+      function renderProject(index) {
+        currentIndex = (index + PROJECTS.length) % PROJECTS.length;
+        const p = PROJECTS[currentIndex];
+        const prevP = PROJECTS[(currentIndex - 1 + PROJECTS.length) % PROJECTS.length];
+        const nextP = PROJECTS[(currentIndex + 1) % PROJECTS.length];
+
+        document.getElementById('breadcrumb-project-name').textContent = p.title;
+        document.getElementById('project-category').textContent = p.category;
+        document.getElementById('project-title').textContent = p.title;
+        document.getElementById('project-summary').textContent = p.summary;
+        document.getElementById('project-overview').textContent = p.overview;
+        document.getElementById('visual-code').textContent = p.visualCode;
+        document.getElementById('visual-meta-left').textContent = p.metaLeft;
+        document.getElementById('visual-meta-right').textContent = p.metaRight;
+        document.getElementById('prev-project-title').textContent = prevP.title;
+        document.getElementById('next-project-title').textContent = nextP.title;
+
+        document.getElementById('project-badges').innerHTML = p.badges.map((b) =>
+          `<span class="px-gutter-sm py-1 rounded-sm bg-surface border border-outline font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">${b}</span>`
+        ).join('');
+
+        document.getElementById('visual-nodes').innerHTML = p.visualNodes.map((n) =>
+          `<div class="p-3 rounded bg-surface-container border ${n.accent ? 'border-primary' : 'border-outline'} text-center">
+            <span class="material-symbols-outlined text-[22px] ${n.accent ? 'text-primary' : 'text-secondary'} block mb-1" aria-hidden="true">${n.icon}</span>
+            <span class="font-label text-label-sm text-on-surface block" data-design-text-token="label-sm">${n.label}</span>
+          </div>`
+        ).join('');
+
+        document.getElementById('project-objectives').innerHTML = p.objectives.map((o) =>
+          `<li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+            <span class="text-body-md text-on-surface" data-design-text-token="body-md">${o}</span>
+          </li>`
+        ).join('');
+
+        document.getElementById('project-tech-grid').innerHTML = p.technologies.map((t) =>
+          `<div class="p-gutter-md rounded bg-surface border border-outline flex items-center gap-gutter-md h-full">
+            <div class="w-10 h-10 rounded bg-surface-container border border-outline flex items-center justify-center text-primary shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">${t.icon}</span>
+            </div>
+            <div>
+              <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">${t.name}</p>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">${t.role}</p>
+            </div>
+          </div>`
+        ).join('');
+
+        document.getElementById('project-contribution').innerHTML = p.contribution.map((c) =>
+          `<li class="p-gutter-md rounded bg-surface-container border border-outline flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">${c.icon}</span>
+            <span class="text-body-md text-on-surface" data-design-text-token="body-md">${c.text}</span>
+          </li>`
+        ).join('');
+
+        document.getElementById('project-workflow').innerHTML = p.workflow.map((w, i) =>
+          `<li class="p-gutter-md rounded bg-surface-container border border-outline flex items-start gap-gutter-md">
+            <span class="px-2 py-0.5 rounded-sm bg-surface border border-outline font-label text-label-sm text-primary shrink-0" data-design-text-token="label-sm">STEP ${i + 1}</span>
+            <div class="space-y-1">
+              <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">${w.title}</p>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">${w.desc}</p>
+            </div>
+          </li>`
+        ).join('');
+
+        document.getElementById('project-features').innerHTML = p.features.map((f) =>
+          `<div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+            <span class="material-symbols-outlined text-[22px] text-primary block" aria-hidden="true">${f.icon}</span>
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">${f.title}</h3>
+            <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">${f.desc}</p>
+          </div>`
+        ).join('');
+
+        const thumbEls = document.querySelectorAll('.gallery-thumb-btn');
+        p.gallery.forEach((g, i) => {
+          if (thumbEls[i]) {
+            const titleEl = thumbEls[i].querySelector('span:last-child');
+            if (titleEl) titleEl.textContent = g.thumb;
+          }
+        });
+        renderGallery(p, 0);
+
+        document.getElementById('project-learnings').innerHTML = p.learnings.map((l) =>
+          `<div class="p-gutter-lg rounded-lg bg-surface border border-outline space-y-gutter-xs h-full">
+            <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">${l.label}</span>
+            <p class="text-body-md text-on-surface" data-design-text-token="body-md">${l.text}</p>
+          </div>`
+        ).join('');
+
+        switchBtns.forEach((btn) => {
+          const active = btn.getAttribute('data-project-id') === p.id;
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          btn.className = active
+            ? 'project-switch-btn px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change'
+            : 'project-switch-btn px-3 py-1.5 rounded-sm bg-surface-container text-on-surface-variant border border-outline hover:border-primary hover:text-on-surface font-label text-label-sm transition-colors duration-state-change';
+        });
+      }
+
+      switchBtns.forEach((btn, idx) => {
+        btn.addEventListener('click', () => renderProject(idx));
+      });
+      if (prevBtn) prevBtn.addEventListener('click', () => renderProject(currentIndex - 1));
+      if (nextBtn) nextBtn.addEventListener('click', () => renderProject(currentIndex + 1));
+
+      document.querySelectorAll('.gallery-thumb-btn').forEach((btn, idx) => {
+        btn.addEventListener('click', () => renderGallery(PROJECTS[currentIndex], idx));
+      });
+    })();
+  </script>
+
+
+</body></html>

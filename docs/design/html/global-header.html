@@ -1,0 +1,263 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Header Component — Atikur Rahman</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#090E17',
+        'elevated-card': '#111C2C',
+        'border-slate': '#1D293B',
+        'electric-cyan': '#16B8C9',
+        'accent-blue': '#3B82F6',
+        'text-primary': '#F8FAFC',
+        'text-secondary': '#94A3B8',
+        'primary': '#16B8C9',
+        'on-primary': '#090E17',
+        'primary-container': '#00363C',
+        'on-primary-container': '#92F1FF',
+        'secondary': '#3B82F6',
+        'on-secondary': '#090E17',
+        'secondary-container': '#002E6A',
+        'on-secondary-container': '#D8E2FF',
+        'surface': '#090E17',
+        'on-surface': '#F8FAFC',
+        'surface-container': '#111C2C',
+        'surface-container-high': '#17253A',
+        'surface-variant': '#111C2C',
+        'on-surface-variant': '#94A3B8',
+        'outline': '#1D293B',
+        'outline-variant': '#263142',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'error': '#EF4444',
+        'on-error': '#410004',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.24px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased p-gutter-xl space-y-gutter-xl">
+
+  <!-- DESKTOP GLOBAL HEADER -->
+  <section class="space-y-gutter-sm">
+    <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+      <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">DESKTOP // STICKY GLOBAL HEADER (1280px)</span>
+      <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Click any link to preview active state</span>
+    </div>
+
+    <header data-component-id="navigation-default" data-component-type="navigation" data-component-variant="default" class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Left: Wordmark + Subtitle -->
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm shrink-0">
+          <div class="w-9 h-9 rounded bg-primary-container border border-outline flex items-center justify-center text-primary shrink-0">
+            <span class="font-label text-label-md" data-design-text-token="label-md">AR</span>
+          </div>
+          <div class="min-w-0">
+            <span class="font-title text-title-md text-on-surface tracking-tight block leading-none whitespace-nowrap" data-design-text-token="title-md">ATIKUR RAHMAN</span>
+            <span class="hidden sm:block font-label text-label-sm text-on-surface-variant tracking-wider mt-0.5 whitespace-nowrap" data-design-text-token="label-sm">IT SUPPORT &amp; SYSTEM ENGINEERING</span>
+          </div>
+        </a>
+
+        <!-- Center: 6 Core Navigation Links -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" data-nav-key="home" aria-current="page" class="desktop-nav-item text-primary font-body font-medium border-b-2 border-primary py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" data-nav-key="about" class="desktop-nav-item text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" data-nav-key="skills" class="desktop-nav-item text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#experience" data-nav-key="experience" class="desktop-nav-item text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#projects" data-nav-key="projects" class="desktop-nav-item text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#services" data-nav-key="services" class="desktop-nav-item text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Services</span>
+          </a>
+        </nav>
+
+        <!-- Right: Contact Me CTA + Mobile Menu Trigger -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-body font-medium transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface whitespace-nowrap">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+          <button id="demo-mobile-open" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+  </section>
+
+  <!-- MOBILE HEADER + SLIDE-OUT DRAWER PREVIEW -->
+  <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+    <div class="lg:col-span-5 space-y-gutter-sm">
+      <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">MOBILE // COMPACT HEADER (390px)</span>
+      <header class="max-w-[390px] bg-surface border border-outline rounded-lg h-16 px-gutter-md flex items-center justify-between gap-gutter-sm">
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <div class="w-8 h-8 rounded bg-primary-container border border-outline flex items-center justify-center text-primary shrink-0">
+            <span class="font-label text-label-md" data-design-text-token="label-md">AR</span>
+          </div>
+          <span class="font-title text-title-md text-on-surface tracking-tight whitespace-nowrap" data-design-text-token="title-md">ATIKUR RAHMAN</span>
+        </a>
+        <button type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </header>
+    </div>
+
+    <div class="lg:col-span-7 space-y-gutter-sm">
+      <span class="font-label text-label-sm text-primary uppercase block" data-design-text-token="label-sm">MOBILE // SLIDE-OUT NAVIGATION DRAWER</span>
+      <div class="max-w-sm bg-surface-container border border-outline rounded-lg overflow-hidden">
+        <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-outline">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">ATIKUR RAHMAN</span>
+          </div>
+          <button type="button" aria-label="Close navigation" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface border border-outline text-on-surface-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+        <nav class="p-gutter-md space-y-1" aria-label="Mobile navigation preview">
+          <a href="#home" aria-current="page" class="flex items-center justify-between px-gutter-md py-2.5 rounded bg-surface-container-high text-primary border border-outline font-body font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Home</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">01</span>
+          </a>
+          <a href="#about" class="flex items-center justify-between px-gutter-md py-2.5 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">About</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">02</span>
+          </a>
+          <a href="#skills" class="flex items-center justify-between px-gutter-md py-2.5 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Skills</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">03</span>
+          </a>
+          <a href="#experience" class="flex items-center justify-between px-gutter-md py-2.5 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Experience</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">04</span>
+          </a>
+          <a href="#projects" class="flex items-center justify-between px-gutter-md py-2.5 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Projects</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">05</span>
+          </a>
+          <a href="#services" class="flex items-center justify-between px-gutter-md py-2.5 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Services</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">06</span>
+          </a>
+        </nav>
+        <footer class="p-gutter-md border-t border-outline">
+          <a href="#contact" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body font-medium hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="text-label-lg font-medium" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+        </footer>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      const items = document.querySelectorAll('.desktop-nav-item');
+      items.forEach((item) => {
+        item.addEventListener('click', (e) => {
+          e.preventDefault();
+          items.forEach((el) => {
+            const active = el === item;
+            if (active) el.setAttribute('aria-current', 'page');
+            else el.removeAttribute('aria-current');
+            el.className = active
+              ? 'desktop-nav-item text-primary font-body font-medium border-b-2 border-primary py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm'
+              : 'desktop-nav-item text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm';
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
