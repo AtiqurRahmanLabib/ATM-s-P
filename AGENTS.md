@@ -1,35 +1,48 @@
 ---
-description: Core engineering guardrails, architecture constraints, and independent review rules for Mahi's Portfolio (frontend-only Next.js).
+description: Core engineering guardrails, commands, and review rules for Mahi's Portfolio (frontend-only Next.js).
 ---
 
-# Mahi's Portfolio — Engineering & Agent Rules
+# Mahi's Portfolio — Agent Guidelines
 
-These rules apply to all agents working in this repository.
+Frontend-only Next.js 16 (App Router) + React 19 + TypeScript (`strict`) + Tailwind CSS v4. Zero backend, database, auth, or custom API routes.
 
-## 1. Non-Negotiable Architecture Constraints
-- **Frontend-only Next.js (App Router) + TypeScript (`strict: true`) + Tailwind CSS.**
-- **Prohibited:** No backend server, no database/ORM, no authentication/accounts, no custom API routes (`src/app/api/*`), no Tailwind Play CDN.
-- **Dependency discipline:** Do not install packages beyond approved stack (`docs/architecture/TECH_STACK.md`) without explicit user approval.
-- **Source preservation:** Never modify, move, or delete original files in `docs/design/`.
-- **Data honesty:** Never invent personal contact details, URLs, testimonials, metrics, or vendor certifications. Keep CSL Academy courses explicitly labeled as completed online training courses.
+## 1. Commands (exact)
 
-## 2. Independent Review & No Self-Approval
-- **Every significant feature requires independent review** by separate role-scoped reviewer(s) before it is considered complete (see `docs/agents/AGENT_ROLES.md` and `docs/agents/REVIEW_WORKFLOW.md`).
-- **Never approve your own implementation.** When acting as an implementer, hand off review to an independent subagent/pass and report its findings verbatim.
-- **Evidence required:** Reviews and release claims must cite actual command output (`npm run lint`, `npm run typecheck`, `npm run build`), inspected files, or browser checks — never assumptions.
-- **Finding format:** Every review finding must state **Severity** (`Critical` | `High` | `Medium` | `Low` | `Info`), **Location** (`file:line`), **Issue**, **Evidence**, and **Recommended Fix**.
+| Goal | Command |
+|------|---------|
+| Dev server | `npm run dev` |
+| Lint | `npm run lint` (ESLint, `eslint-config-next`) |
+| Typecheck | `npm run typecheck` (`tsc --noEmit`, strict) |
+| Production build | `npm run build` (`next build`) |
+| Serve build locally | `npm run start` |
 
-## 3. Approval Gates (Safety Rules)
-- **Never automatically commit, push, deploy, or run destructive commands** (e.g., deleting files, force-pushing, resetting git history) without explicit approval from the user.
-- Present proposed git/deploy actions clearly and wait for confirmation.
+Verification order before review/release: `lint -> typecheck -> build` (add `npm audit` for the dependency gate). There is **no `npm test` script** — no test runner is installed; verification is via build output and manual/browser checks.
 
-## 4. Reference Documentation
-- Requirements: `docs/requirements/SRS.md`, `docs/requirements/PROJECT_BRIEF.md`
-- Architecture & Stack: `docs/architecture/FRONTEND_ARCHITECTURE.md`, `docs/architecture/TECH_STACK.md`, `docs/architecture/DECISION_LOG.md`
-- Design System: `docs/architecture/DESIGN_SYSTEM.md`, `docs/architecture/COMPONENT_ARCHITECTURE.md`, `docs/design/design-system.md`
-- QA & Accessibility: `docs/quality/TESTING_STRATEGY.md`, `docs/quality/ACCESSIBILITY_CHECKLIST.md`
-- Agent Workflow: `docs/agents/AGENT_ROLES.md`, `docs/agents/REVIEW_WORKFLOW.md`
-- On-Demand Skills: `.agents/skills/feature-review/SKILL.md`, `.agents/skills/release-check/SKILL.md`
+## 2. Layout & conventions
+
+- **Path alias:** `@/*` maps to `./src/*` (`tsconfig.json`).
+- **Entrypoints:** `src/app/layout.tsx` (root layout, fonts, metadata), `src/app/page.tsx` (home), `src/app/globals.css` (Tailwind `@theme inline` design tokens).
+- **Fonts:** loaded via `next/font/google` in `layout.tsx` (Space Grotesk, Inter, JetBrains Mono with `monospace` fallback), self-hosted at build.
+- **Styling:** compiled Tailwind, no Play CDN. Token values in `globals.css` match `docs/design/design-system.md` (29 colors verified). **Never edit `docs/design/`.**
+- **Components:** Server Components by default. Only 4 client islands use `'use client'`: `MobileDrawer`, `ProjectFilterGrid`, `CaseStudyGallery`, `ContactForm`. Internal navigation via `next/link`. Class merging via `cn()` in `src/lib/cn.ts` (`clsx` + `tailwind-merge`).
+- **Data:** typed static content in `src/data/*.ts`, interfaces in `src/types/`. Both hold only `.gitkeep` placeholders — most pages/components are not yet implemented; this is a foundation repo.
+- **`next.config.ts`:** minimal; `output: "export"` + `images: { unoptimized: true }` are commented out (pending DEP-009) for static hosting.
+- **Env:** no `.env` files or secrets; `.env*` is gitignored.
+
+## 3. Review & safety gates (from `docs/agents/`)
+
+- **No self-approval:** the implementer never approves their own code. Hand review to an independent subagent/pass and report findings verbatim.
+- **Evidence required:** approvals cite `npm run lint`, `npm run typecheck`, `npm run build` output, inspected files, or browser checks — never assumptions.
+- **Roles/workflow:** see `docs/agents/AGENT_ROLES.md` (9 reviewer roles) and `docs/agents/REVIEW_WORKFLOW.md` (change-to-reviewer matrix, finding format, human-in-the-loop).
+- **Never automatically commit, push, deploy, or run destructive commands.** Present proposed git/deploy actions and wait for explicit user approval.
+
+## 4. Key docs
+
+Requirements: `docs/requirements/SRS.md`, `docs/requirements/PROJECT_BRIEF.md`
+Architecture: `docs/architecture/FRONTEND_ARCHITECTURE.md`, `TECH_STACK.md`, `DECISION_LOG.md`
+Component/design: `docs/architecture/COMPONENT_ARCHITECTURE.md`, `DESIGN_SYSTEM.md`, `docs/design/design-system.md` (read-only)
+QA: `docs/quality/TESTING_STRATEGY.md`, `docs/quality/ACCESSIBILITY_CHECKLIST.md`
+On-demand skills: `.agents/skills/feature-review/SKILL.md`, `.agents/skills/release-check/SKILL.md`
 
 <!-- BEGIN:nextjs-agent-rules -->
 
