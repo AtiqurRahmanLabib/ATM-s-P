@@ -51,20 +51,15 @@ export default function MobileDrawer({
         return;
       }
       if (e.key !== "Tab") return;
-      e.preventDefault();
       const active = document.activeElement as HTMLElement | null;
       if (e.shiftKey) {
-        if (
-          !active ||
-          active === closeBtnRef.current ||
-          active === firstFocusableRef.current
-        ) {
+        if (active === closeBtnRef.current) {
+          e.preventDefault();
           lastFocusableRef.current?.focus();
         }
-      } else {
-        if (!active || active === lastFocusableRef.current) {
-          firstFocusableRef.current?.focus();
-        }
+      } else if (active === lastFocusableRef.current) {
+        e.preventDefault();
+        closeBtnRef.current?.focus();
       }
     };
     document.addEventListener("keydown", handleKeyDown);
@@ -85,11 +80,16 @@ export default function MobileDrawer({
         />
       )}
       <div
+        id="mobile-drawer"
         ref={drawerRef}
-        className={`fixed top-0 left-0 z-50 h-full w-full max-w-xs bg-surface-container border-r border-outline transform transition-transform ${
+        role="dialog"
+        aria-modal="true"
+        aria-label="Navigation menu"
+        aria-hidden={!isOpen}
+        className={`fixed top-0 left-0 z-50 h-full w-full max-w-xs bg-surface-container border-r border-outline transform transition-all ${
           isOpen
-            ? "translate-x-0 duration-[220ms] ease-[cubic-bezier(0.2,0,0,1)]"
-            : "-translate-x-full duration-[150ms] ease-[cubic-bezier(0.3,0,1,1)]"
+            ? "visible translate-x-0 duration-[220ms] ease-[cubic-bezier(0.2,0,0,1)]"
+            : "invisible pointer-events-none -translate-x-full duration-[150ms] ease-[cubic-bezier(0.3,0,1,1)]"
         }`}
       >
         <div className="flex h-16 items-center justify-between px-gutter-md border-b border-outline">
