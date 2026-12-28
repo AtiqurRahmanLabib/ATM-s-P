@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import {
   ArrowUpRight,
   Briefcase,
-  Code2,
   Globe,
   Mail,
   MapPin,
@@ -61,8 +60,8 @@ export default function ContactPage() {
                   Contact Information
                 </h2>
                 <p className="text-body-md text-on-surface-variant">
-                  Approved contact channels and profile links. Pending items
-                  will become active once supplied.
+                  Direct contact channels and profile links for reaching Atikur
+                  Rahman.
                 </p>
               </div>
 
@@ -153,48 +152,6 @@ export default function ContactPage() {
                       </span>
                       <p className="break-words font-title text-title-md text-on-surface-variant">
                         [LinkedIn profile URL pending]
-                      </p>
-                    </div>
-                  </div>
-                )}
-
-                {/* GitHub */}
-                {isSafeHttpUrl(CONTACT_INFO.githubUrl) ? (
-                  <a
-                    href={CONTACT_INFO.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex items-start justify-between gap-gutter-md rounded-lg border border-outline bg-surface-container p-gutter-md transition-colors duration-[var(--duration-state-change)] hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                  >
-                    <div className="flex min-w-0 items-start gap-gutter-md">
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded border border-outline bg-surface text-primary">
-                        <Code2 className="h-5 w-5 stroke-[1.75]" aria-hidden="true" />
-                      </div>
-                      <div className="min-w-0">
-                        <span className="block font-label text-label-sm uppercase text-on-surface-variant">
-                          GitHub
-                        </span>
-                        <p className="truncate font-title text-title-md text-on-surface group-hover:text-primary">
-                          View GitHub Profile
-                        </p>
-                      </div>
-                    </div>
-                    <ArrowUpRight
-                      className="mt-1 h-4 w-4 shrink-0 text-on-surface-variant group-hover:text-primary stroke-[1.75]"
-                      aria-hidden="true"
-                    />
-                  </a>
-                ) : (
-                  <div className="flex items-start gap-gutter-md rounded-lg border border-outline bg-surface-container p-gutter-md">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded border border-outline bg-surface text-primary">
-                      <Code2 className="h-5 w-5 stroke-[1.75]" aria-hidden="true" />
-                    </div>
-                    <div className="min-w-0">
-                      <span className="block font-label text-label-sm uppercase text-on-surface-variant">
-                        GitHub
-                      </span>
-                      <p className="break-words font-title text-title-md text-on-surface-variant">
-                        [GitHub profile URL pending]
                       </p>
                     </div>
                   </div>

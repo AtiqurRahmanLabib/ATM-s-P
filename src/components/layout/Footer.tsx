@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Briefcase, Code2, Mail } from "lucide-react";
+import { Briefcase, Mail } from "lucide-react";
 import { CONTACT_INFO } from "@/data/contact";
 import { CONTACT_HREF, FOOTER_LINKS } from "@/data/navigation";
 import { isSafeHttpUrl } from "@/lib/url";
@@ -13,7 +13,7 @@ const TECHNICAL_FOCUS = [
 ] as const;
 
 interface SocialItem {
-  id: "github" | "linkedin" | "contact";
+  id: "linkedin" | "contact";
   label: string;
   href: string | null;
   external?: boolean;
@@ -22,8 +22,6 @@ interface SocialItem {
 function SocialIcon({ id }: { id: SocialItem["id"] }) {
   const iconClass = "h-[18px] w-[18px] stroke-[1.75]";
   switch (id) {
-    case "github":
-      return <Code2 className={iconClass} aria-hidden="true" />;
     case "linkedin":
       return <Briefcase className={iconClass} aria-hidden="true" />;
     case "contact":
@@ -33,14 +31,6 @@ function SocialIcon({ id }: { id: SocialItem["id"] }) {
 
 export default function Footer() {
   const socialItems: readonly SocialItem[] = [
-    {
-      id: "github",
-      label: "GitHub",
-      href: isSafeHttpUrl(CONTACT_INFO.githubUrl)
-        ? CONTACT_INFO.githubUrl
-        : null,
-      external: true,
-    },
     {
       id: "linkedin",
       label: "LinkedIn",

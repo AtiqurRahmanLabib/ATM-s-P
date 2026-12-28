@@ -38,7 +38,7 @@ export default function MediaFrame({
           src={src}
           alt={alt}
           fill
-          className="object-cover"
+          className="object-cover object-top"
           sizes="(max-width: 1024px) 100vw, 33vw"
         />
       </div>

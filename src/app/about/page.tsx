@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -12,7 +13,6 @@ import {
   Server,
   Share2,
   Terminal,
-  User,
 } from "lucide-react";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import Badge from "@/components/ui/Badge";
@@ -135,12 +135,14 @@ export default function AboutPage() {
                 className="space-y-gutter-lg rounded-lg border border-outline bg-surface-container p-gutter-lg"
               >
                 <div className="flex items-center gap-gutter-md border-b border-outline pb-gutter-md">
-                  <div
-                    className="flex h-16 w-16 shrink-0 items-center justify-center rounded-md border border-outline bg-surface text-primary"
-                    role="img"
-                    aria-label="Atikur Rahman portrait placeholder, photo pending"
-                  >
-                    <User className="h-7 w-7 stroke-[1.75]" aria-hidden="true" />
+                  <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-md border border-outline bg-surface">
+                    <Image
+                      src="/images/profile/atikur-rahman.jpeg"
+                      alt="Portrait of Atikur Rahman"
+                      fill
+                      className="object-cover object-top"
+                      sizes="64px"
+                    />
                   </div>
                   <div className="min-w-0">
                     <span className="block font-label text-label-sm uppercase text-primary">
@@ -150,7 +152,7 @@ export default function AboutPage() {
                       Atikur Rahman
                     </h3>
                     <p className="font-label text-label-sm text-on-surface-variant">
-                      Portrait placeholder · Photo pending
+                      IT Support &amp; Junior System Engineer
                     </p>
                   </div>
                 </div>

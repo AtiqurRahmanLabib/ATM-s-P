@@ -11,11 +11,11 @@ export default function AboutPreviewSection() {
     >
       <div className="mx-auto max-w-7xl px-gutter-md py-section-sm sm:px-gutter-lg lg:px-gutter-xl lg:py-section-md">
         <div className="grid grid-cols-1 items-center gap-gutter-xl lg:grid-cols-12">
-          {/* Portrait Placeholder */}
+          {/* Portrait */}
           <div className="lg:col-span-4">
             <MediaFrame
-              src={null}
-              alt="Atikur Rahman portrait placeholder, photo pending"
+              src="/images/profile/atikur-rahman.jpeg"
+              alt="Portrait of Atikur Rahman, IT Support & Junior System Engineer"
               aspect="portrait"
               placeholderTitle="ATIKUR RAHMAN"
               placeholderLabel="Portrait placeholder · Photo pending"

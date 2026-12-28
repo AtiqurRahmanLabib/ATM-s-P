@@ -5,5 +5,4 @@ export interface ContactInfo {
   timezoneLabel: string;
   countryCode: string;
   linkedinUrl: string | null;
-  githubUrl: string | null;
 }
